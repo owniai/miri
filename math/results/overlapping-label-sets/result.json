@@ -1,0 +1,46 @@
+{
+  "id": "R-SCRSEGOG",
+  "module": "T-UN2F9END",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-RSA1B2TN",
+          "use": "Individual test and entropy budgets before conditioning."
+        },
+        {
+          "id": "R-GANW0YS9",
+          "use": "Selected levels and polynomial dependence of matrix potentials."
+        },
+        {
+          "id": "R-48ICC0CB",
+          "use": "Lower bound on a fresh subset with selected labels frozen."
+        },
+        {
+          "id": "R-WKMISS1Z",
+          "use": "Convergence of reciprocal thresholds."
+        },
+        {
+          "id": "R-P5K5D0FT",
+          "use": "Graph LDP in the strict range."
+        },
+        {
+          "id": "R-IU8G4KXR",
+          "use": "Finite incidence comparison for the divisorial formula."
+        },
+        {
+          "id": "R-0743C3J7",
+          "use": "Uniform one-sided basis approximation."
+        },
+        {
+          "id": "R-2264Q2TH",
+          "use": "Continuity in entropy sublevels and the uniform dual-test error."
+        },
+        {
+          "id": "R-ZOSZJM6R",
+          "use": "Exponential moments of the normalized potentials used in replacing the class weights."
+        }
+      ]
+    }
+  }
+}

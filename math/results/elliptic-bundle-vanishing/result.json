@@ -1,0 +1,14 @@
+{
+  "id": "R-GIQX6AIM",
+  "module": "C-IASDYZ5X",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-J7EC66OV",
+          "use": "Test ampleness and pseudoeffectivity of the coefficient classes and count sections in the positive definite range."
+        }
+      ]
+    }
+  }
+}

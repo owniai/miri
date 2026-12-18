@@ -1,0 +1,14 @@
+{
+  "id": "R-2MMMJEAA",
+  "module": "Q-URBQHU5S",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-HWK88UY5",
+          "use": "Compare the minimum of the normalized Rees orders with their positive weighted average."
+        }
+      ]
+    }
+  }
+}

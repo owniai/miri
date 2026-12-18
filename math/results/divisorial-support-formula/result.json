@@ -1,0 +1,22 @@
+{
+  "id": "R-YO63WHT5",
+  "module": "T-UN2F9END",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-WHXIU7QZ",
+          "use": "Convergence of the unrestricted faces and the support formula for reciprocal integrability."
+        },
+        {
+          "id": "R-0743C3J7",
+          "use": "Pointwise basis limits and the uniform upper comparison required for the supremum."
+        },
+        {
+          "id": "R-IU8G4KXR.b",
+          "use": "The upper inequality for weighted determinant orders, with bounded additive error before division by degree."
+        }
+      ]
+    }
+  }
+}

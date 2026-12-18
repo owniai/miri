@@ -1,0 +1,14 @@
+{
+  "id": "R-ZW5ZH35K",
+  "module": "Q-EGOC1SBM",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-4LIH7O05",
+          "use": "Use triviality of the connected group, normalizability at every order and the failure of lower semicontinuity on all probabilities."
+        }
+      ]
+    }
+  }
+}

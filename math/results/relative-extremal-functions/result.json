@@ -1,0 +1,14 @@
+{
+  "id": "R-LK6X0K3I",
+  "module": "Q-26CGUUU0",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-LXCDW2R3",
+          "use": "Apply the quotient estimate at the contact level and propagate constancy across the contact set."
+        }
+      ]
+    }
+  }
+}

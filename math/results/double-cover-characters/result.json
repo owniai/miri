@@ -1,0 +1,14 @@
+{
+  "id": "R-ZRZ7JMWE",
+  "module": "C-14J4IQVF",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-L2D9NJNE",
+          "use": "Identify the closed orbit and recover parameter directions inside the affine quotient chart."
+        }
+      ]
+    }
+  }
+}

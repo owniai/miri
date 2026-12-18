@@ -1,0 +1,22 @@
+{
+  "id": "R-OHBCVKSQ",
+  "module": "T-FHXHTAH9",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-JVTH2G3M",
+          "use": "Select the logarithmic Lie lattice and identify the integral of its projection codimensions."
+        },
+        {
+          "id": "R-F937OM0S",
+          "use": "Bound the total length of the transversal pivots at irrational penalties."
+        },
+        {
+          "id": "R-HS5BF6ZA",
+          "use": "Obtain simultaneous row prices at zero penalty."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "R-0XYW582S",
+  "module": "T-UN2F9END",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-WKMISS1Z",
+          "use": "Read the entropy budget from the zero-mass face."
+        },
+        {
+          "id": "R-YO63WHT5",
+          "use": "Compute the support value."
+        },
+        {
+          "id": "R-WHXIU7QZ",
+          "use": "Verify the comparison hypotheses for the ambient model."
+        }
+      ]
+    }
+  }
+}

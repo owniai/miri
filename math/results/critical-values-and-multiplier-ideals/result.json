@@ -1,0 +1,14 @@
+{
+  "id": "R-C6HEK49P",
+  "module": "Q-APFTQ20W",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-4JWSHFMK",
+          "use": "Collapse onto the strict sublevel, also after restriction of the relative chains by image support."
+        }
+      ]
+    }
+  }
+}

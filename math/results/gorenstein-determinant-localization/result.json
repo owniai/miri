@@ -1,0 +1,18 @@
+{
+  "id": "R-6GEZ2NN3",
+  "module": "T-FHXHTAH9",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-L2D9NJNE",
+          "use": "Identify the moduli fibre and the closed incidence loci of all optimal centres."
+        },
+        {
+          "id": "R-OHBCVKSQ",
+          "use": "Convert avoidance by marked subconfigurations into a uniform klt margin."
+        }
+      ]
+    }
+  }
+}

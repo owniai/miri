@@ -1,0 +1,14 @@
+{
+  "id": "R-4KBKMUVV",
+  "module": "Q-5HT4VRZE",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-5YNZ37HC",
+          "use": "Use the fourfold, its rational-exit coordinate and the rescaled logarithmic estimate with uniform radius and error."
+        }
+      ]
+    }
+  }
+}

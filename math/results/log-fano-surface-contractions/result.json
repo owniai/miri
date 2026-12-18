@@ -1,0 +1,14 @@
+{
+  "id": "R-ACJBAUWU",
+  "module": "C-14J4IQVF",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-WHXIU7QZ",
+          "use": "Take the independent mean limit in the radial determinant identity for each fixed shift."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "R-HS5BF6ZA",
+  "module": "T-FHXHTAH9",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-BJ47A6LI",
+          "use": "Compare the unrestricted capacity and the transversal sum."
+        }
+      ]
+    }
+  }
+}

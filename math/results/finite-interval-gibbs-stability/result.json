@@ -1,0 +1,14 @@
+{
+  "id": "R-T9FH39MA",
+  "module": "Q-BWJ51BM9",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-6PCK6E9W",
+          "use": "Turns strict basis stability at a finite list of fixed levels into strict Gibbs stability on a single product."
+        }
+      ]
+    }
+  }
+}

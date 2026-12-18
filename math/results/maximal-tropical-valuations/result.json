@@ -1,0 +1,30 @@
+{
+  "id": "R-P3TZHY58",
+  "module": "Q-42QKLEPV",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-BO9VIXOR",
+          "use": "Convert affine finite generation to the section-ring condition in Liu’s criterion."
+        },
+        {
+          "id": "R-85S4E2BL",
+          "use": "Apply the barycenter theorem and contractibility of simultaneous upper cuts on the section cone."
+        },
+        {
+          "id": "R-AYS9WCR4",
+          "use": "Apply the finite-relation argument in a rational subspace and finite-cover transfer on the section cone."
+        },
+        {
+          "id": "R-D0G9UELL",
+          "use": "For a maximal local valuation, finite isolation is equivalent to finite generation via the Kollár criterion."
+        },
+        {
+          "id": "R-SSR0OK7W",
+          "use": "The relative curve criterion converts a nonnegative tangent with enough stationary initials into a common interval of domination."
+        }
+      ]
+    }
+  }
+}

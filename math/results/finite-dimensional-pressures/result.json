@@ -1,0 +1,30 @@
+{
+  "id": "R-YTVZ6XHM",
+  "module": "T-MQ739QIA",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-BC66FZLT",
+          "use": "The projective entropy inequality for bounded interior densities."
+        },
+        {
+          "id": "R-76J3MKFD",
+          "use": "The shared upper bound for all three pressures."
+        },
+        {
+          "id": "R-ZZYV3AAU",
+          "use": "Bounded-density product means for the cutoff tests."
+        },
+        {
+          "id": "R-QFO596LY",
+          "use": "Identification of those means on the subseries."
+        },
+        {
+          "id": "R-ZOSZJM6R",
+          "use": "Compactness of normalized potentials for minimization and cutoff estimates."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "R-BTBK9VMM",
+  "module": "Q-WQIISVF2",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-J7EC66OV",
+          "use": "Compute the allowed order along the kernel of addition from positive semidefiniteness."
+        }
+      ]
+    }
+  }
+}

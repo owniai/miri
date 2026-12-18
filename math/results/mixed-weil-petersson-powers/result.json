@@ -1,0 +1,18 @@
+{
+  "id": "R-5UBPLLOG",
+  "module": "A-SSQKXN4L",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-O7MBUY8T",
+          "use": "Compact-family pressure bounds and first marginal estimates through the entropy comparison."
+        },
+        {
+          "id": "R-8RASBCT3",
+          "use": "Boundary growth and, after establishing interior positivity, full mixed cohomological masses."
+        }
+      ]
+    }
+  }
+}

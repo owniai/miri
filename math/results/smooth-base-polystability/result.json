@@ -1,0 +1,30 @@
+{
+  "id": "R-ELLL7FUU",
+  "module": "Q-SBFRU1BS",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-9K5IEK0W.d",
+          "use": "Relate global Gibbs and K-semistability."
+        },
+        {
+          "id": "R-48ICC0CB",
+          "use": "Test the rounded laws at finite level."
+        },
+        {
+          "id": "R-S4VYZ1FP",
+          "use": "Identify all limiting centred thresholds."
+        },
+        {
+          "id": "R-2264Q2TH",
+          "use": "Control the anchor error in the energy suprema."
+        },
+        {
+          "id": "R-PAPI18RK",
+          "use": "Define the averaged infinitesimal Gram matrix used to construct the stable compact set."
+        }
+      ]
+    }
+  }
+}

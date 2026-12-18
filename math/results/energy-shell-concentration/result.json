@@ -1,0 +1,18 @@
+{
+  "id": "R-XH73ZCRI",
+  "module": "T-UN2F9END",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-BEYNNCAQ",
+          "use": "Use the actual-norm graph bounds, the finite-entropy energy range and the two endpoint approximations."
+        },
+        {
+          "id": "R-VBLC4HZM",
+          "use": "Convert the shell mass and conditional empirical rate into total variation convergence of the fixed marginals."
+        }
+      ]
+    }
+  }
+}

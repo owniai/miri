@@ -1,0 +1,12 @@
+* text=auto eol=lf
+*.pdf binary
+reader/assets/data.js linguist-generated=true
+reader/assets/math.js linguist-generated=true
+reader/assets/katex.css linguist-generated=true
+math/results/**/PROOF-ORDER.md linguist-generated=true
+RESULTS.md linguist-generated=true
+docs/OPEN-CASES.md linguist-generated=true
+docs/REFERENCES.md linguist-generated=true
+RESULTS.zh-CN.md linguist-generated=true
+docs/OPEN-CASES.zh-CN.md linguist-generated=true
+docs/REFERENCES.zh-CN.md linguist-generated=true

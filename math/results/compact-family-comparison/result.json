@@ -1,0 +1,18 @@
+{
+  "id": "R-O7MBUY8T",
+  "module": "T-MQ739QIA",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-DT0OGD6S",
+          "use": "Coordinatewise heat comparison and transport by matching."
+        },
+        {
+          "id": "R-BC66FZLT",
+          "use": "Passage from independent determinant means to the section entropy and projective defect."
+        }
+      ]
+    }
+  }
+}

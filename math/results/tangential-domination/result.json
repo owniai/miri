@@ -1,0 +1,14 @@
+{
+  "id": "R-AYS9WCR4",
+  "module": "T-25G0W81X",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-85S4E2BL",
+          "use": "Contractibility of the cut by all downstairs inequalities on a single primary computing locus."
+        }
+      ]
+    }
+  }
+}

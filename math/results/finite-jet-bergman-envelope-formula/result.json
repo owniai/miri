@@ -1,0 +1,14 @@
+{
+  "id": "R-BBIVYPXK",
+  "module": "T-445XMJ68",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-HWK88UY5",
+          "use": "Use the divisorial bounds for multiplier ideals and the local logarithmic estimate in the outer limit."
+        }
+      ]
+    }
+  }
+}

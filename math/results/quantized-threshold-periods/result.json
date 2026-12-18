@@ -1,0 +1,14 @@
+{
+  "id": "R-AHFI9TZL",
+  "module": "Q-ZIBSGFCM",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-D99ADVYX",
+          "use": "Control arbitrary paired adapted bases on the product divisor."
+        }
+      ]
+    }
+  }
+}

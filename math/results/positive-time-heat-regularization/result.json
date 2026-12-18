@@ -1,0 +1,34 @@
+{
+  "id": "R-KKAXVUQB",
+  "module": "Q-S2YXBNR4",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-DT0OGD6S",
+          "use": "Matching error at fixed positive time and the one-sided heat inequality."
+        },
+        {
+          "id": "R-ZZYV3AAU",
+          "use": "Independent mean convergence for each smoothed law."
+        },
+        {
+          "id": "R-QFO596LY",
+          "use": "Holomorphic specialization and identification of the dual limit."
+        },
+        {
+          "id": "R-2264Q2TH",
+          "use": "Uniform continuity on entropy sublevels."
+        },
+        {
+          "id": "R-WHXIU7QZ",
+          "use": "Joint graph upper bound and exponential growth control at a slightly larger tilt."
+        },
+        {
+          "id": "R-QVFO2EEC.b",
+          "use": "Normalizing pressure for the fixed negative inverse temperature."
+        }
+      ]
+    }
+  }
+}

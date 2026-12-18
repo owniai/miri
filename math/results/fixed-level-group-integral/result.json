@@ -1,0 +1,18 @@
+{
+  "id": "R-FASHHQF8",
+  "module": "Q-SUI3OJPY",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-ZRZ7JMWE",
+          "use": "Supply the deformation, parameter injection and negative character asymptotics."
+        },
+        {
+          "id": "R-6GEZ2NN3",
+          "use": "Transfer integrability of the weighted Haar integral to the whole product."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "R-XLANI8IY",
+  "module": "A-CYVK4VP4",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-HS5BF6ZA",
+          "use": "Apply the pivot norm in the Taylor filtration."
+        },
+        {
+          "id": "R-JVTH2G3M",
+          "use": "Compute the total codimension in the full lattice before optimizing it."
+        }
+      ]
+    }
+  }
+}

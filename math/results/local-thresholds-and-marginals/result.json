@@ -1,0 +1,26 @@
+{
+  "id": "R-DRB95SD1",
+  "module": "T-FHXHTAH9",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-GZVC1KMY",
+          "use": "Joint comparison localized by almost sure proximity, iid recovery and mass scaling."
+        },
+        {
+          "id": "R-O70N2B10",
+          "use": "Global threshold and subcritical LDP."
+        },
+        {
+          "id": "R-OHBCVKSQ",
+          "use": "Excludes support tuples outside the closed optimal incidence set on a smooth Fano."
+        },
+        {
+          "id": "R-EENHF3WK",
+          "use": "The KE criterion for finite automorphism group."
+        }
+      ]
+    }
+  }
+}

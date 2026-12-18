@@ -1,0 +1,14 @@
+{
+  "id": "R-D0G9UELL",
+  "module": "T-25G0W81X",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-9Y996D6N",
+          "use": "Obtains a special complement from the inequality for the relatively ample ideal."
+        }
+      ]
+    }
+  }
+}

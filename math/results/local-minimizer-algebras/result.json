@@ -1,0 +1,14 @@
+{
+  "id": "R-AUGXOG9N",
+  "module": "Q-WO682CBF",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-48PNBIFW",
+          "use": "Apply strict comparison after shifting the local minimizer to the vertex by a positive Reeb grading."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "R-978EXN1O",
+  "module": "Q-ND9FMF0Q",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-1MZ9QWWO",
+          "use": "Invert the primary-ideal tests on each dominating blowup model."
+        }
+      ]
+    }
+  }
+}

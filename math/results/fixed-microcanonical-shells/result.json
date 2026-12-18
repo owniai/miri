@@ -1,0 +1,22 @@
+{
+  "id": "R-IY0VLTDP",
+  "module": "Q-03KND6W0",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-P5K5D0FT",
+          "use": "Joint upper and lower bounds at zero tilt."
+        },
+        {
+          "id": "R-QFO596LY",
+          "use": "Translate the Gram normalization to the prescribed metric."
+        },
+        {
+          "id": "R-WHXIU7QZ",
+          "use": "Use product recovery and the verified ambient comparison."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": "R-NAVOD6CC",
+  "module": "T-UN2F9END",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-RSA1B2TN",
+          "use": "Almost sure approximation for product backgrounds."
+        },
+        {
+          "id": "R-P5K5D0FT",
+          "use": "Use open events on the energy graph."
+        },
+        {
+          "id": "R-S4VYZ1FP",
+          "use": "For constrained backgrounds use the strengthened fibre estimate."
+        },
+        {
+          "id": "R-WHXIU7QZ",
+          "use": "Use zero tilt with the product law, including the change of density."
+        }
+      ]
+    }
+  }
+}

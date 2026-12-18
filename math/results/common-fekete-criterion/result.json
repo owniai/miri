@@ -1,0 +1,18 @@
+{
+  "id": "R-V32XQH3S",
+  "module": "Q-Y1DXR0MB",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-M6T3UZLP",
+          "use": "Common recovery on prescribed prefixes and the lower bound for each individual energy."
+        },
+        {
+          "id": "R-QFO596LY",
+          "use": "Differentiable equilibrium pressure and identification of its unique minimizing measure."
+        }
+      ]
+    }
+  }
+}

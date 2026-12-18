@@ -1,0 +1,14 @@
+{
+  "id": "R-AIINQRQL",
+  "module": "Q-EARY1HZM",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-JL1DNI6J",
+          "use": "Use the sufficient direction with the given place as its own reference valuation."
+        }
+      ]
+    }
+  }
+}

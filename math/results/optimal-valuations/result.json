@@ -1,0 +1,18 @@
+{
+  "id": "R-N7AEA5S7",
+  "module": "T-FHXHTAH9",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-L2D9NJNE",
+          "use": "The affine frame argument, Gauss transport, cocharacter description and incidence proof, applied to the single total marking after the moduli check here. The proportional slice remains available for zero original boundary."
+        },
+        {
+          "id": "R-OHBCVKSQ",
+          "use": "A uniform strict mean-order margin for divisorial centres missing the closed flag incidence on the semistable family."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "R-GZVC1KMY",
+  "module": "T-UN2F9END",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-2264Q2TH",
+          "use": "Smooth quantization on fixed ample approximants and small exponential moments."
+        },
+        {
+          "id": "R-WM08P1XJ",
+          "use": "Logarithmic Jacobian estimate with poles cleared on the resolution."
+        },
+        {
+          "id": "R-BJ47A6LI",
+          "use": "Capacity inequality for the positive semidefinite jet blocks."
+        }
+      ]
+    }
+  }
+}

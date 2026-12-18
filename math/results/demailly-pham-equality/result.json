@@ -1,0 +1,14 @@
+{
+  "id": "R-ZJ33MP4N",
+  "module": "Q-VR6USAUL",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-VLAQTJVO",
+          "use": "The strict comparison of mixed multiplicities and the finite-discrepancy equality classification give the analytic weights."
+        }
+      ]
+    }
+  }
+}

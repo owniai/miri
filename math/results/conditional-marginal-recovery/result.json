@@ -1,0 +1,34 @@
+{
+  "id": "R-RSA1B2TN",
+  "module": "T-UN2F9END",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-48ICC0CB",
+          "use": "Lower bound conditional on the recorded coordinates."
+        },
+        {
+          "id": "R-WM08P1XJ",
+          "use": "Upper bound with determinant penalty and entropy-small jet error."
+        },
+        {
+          "id": "R-0Q33Y5UB",
+          "use": "Absorption of depths on exceptional labels."
+        },
+        {
+          "id": "R-GANW0YS9",
+          "use": "Encoding by a small set and discretized weights."
+        },
+        {
+          "id": "R-2264Q2TH",
+          "use": "Quantized comparison and smooth dual tests."
+        },
+        {
+          "id": "R-ZOSZJM6R",
+          "use": "The one-coordinate replacement estimate and entropy growth of the dual."
+        }
+      ]
+    }
+  }
+}

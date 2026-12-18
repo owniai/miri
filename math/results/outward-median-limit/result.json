@@ -1,0 +1,14 @@
+{
+  "id": "R-5Z8VVGOD",
+  "module": "Q-EGOC1SBM",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-5OIZ8QSN",
+          "use": "Use the two-shift reserve and conditional density estimates."
+        }
+      ]
+    }
+  }
+}

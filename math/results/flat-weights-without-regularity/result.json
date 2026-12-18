@@ -1,0 +1,18 @@
+{
+  "id": "R-AX9C89SY",
+  "module": "Q-MQO08S3Y",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-7XTG5E1I",
+          "use": "Apply the degree formula to the iterated plane map with the remaining coordinate powers adjoined."
+        },
+        {
+          "id": "R-RUT3CM4O",
+          "use": "Use the decreasing truncations, the tail estimate on the coordinate shell and the Poisson bound for the angular averages."
+        }
+      ]
+    }
+  }
+}

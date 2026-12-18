@@ -1,0 +1,22 @@
+{
+  "id": "R-BEYNNCAQ",
+  "module": "T-UN2F9END",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-GZVC1KMY",
+          "use": "Singular-background entropy comparison, continuity and independent recovery for the root metric."
+        },
+        {
+          "id": "R-P5K5D0FT",
+          "use": "Zero-tilt graph upper and lower bounds from the resolution comparison."
+        },
+        {
+          "id": "R-QFO596LY",
+          "use": "Normalized Gram shift from the root metric to the given smooth metric on the resolution."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "R-762GFA9D",
+  "module": "Q-UOY5W3ZT",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-B1F7SVFI",
+          "use": "Realize the positive Cremona steps by actual curves on one blowup."
+        }
+      ]
+    }
+  }
+}

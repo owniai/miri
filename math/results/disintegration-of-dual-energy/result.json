@@ -1,0 +1,18 @@
+{
+  "id": "R-W1JI7YHV",
+  "module": "T-UN2F9END",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-QFO596LY",
+          "use": "Continuous obstacle Gram limit on each resolution for the pullbacks of the complete ample systems."
+        },
+        {
+          "id": "R-O70N2B10",
+          "use": "A positive subcritical entropy bound gives integrable conditional energies."
+        }
+      ]
+    }
+  }
+}

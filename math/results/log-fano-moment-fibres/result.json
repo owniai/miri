@@ -1,0 +1,18 @@
+{
+  "id": "R-D1NK0QN9",
+  "module": "T-UN2F9END",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-GZVC1KMY",
+          "use": "Uniform control on a small moment band and iid recovery after conditioning."
+        },
+        {
+          "id": "R-O70N2B10",
+          "use": "Ambient zero-tilt joint LDP used on bounded strips."
+        }
+      ]
+    }
+  }
+}

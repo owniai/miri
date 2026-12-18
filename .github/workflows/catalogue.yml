@@ -1,0 +1,49 @@
+name: Catalogue
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  check:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+      - name: Compare independent ID assignments before checking the merged tree
+        if: github.event_name == 'pull_request'
+        env:
+          TARGET: ${{ github.event.pull_request.base.sha }}
+          INCOMING: ${{ github.event.pull_request.head.sha }}
+        run: python tools/miri.py check --merge "$TARGET" "$INCOMING"
+      - name: Check statements, proofs, routes and links
+        env:
+          # A draft may need a new ID. Only integrated IDs are permanent.
+          BASE: ${{ github.event.pull_request.base.sha || (github.ref_name == github.event.repository.default_branch && github.event.before) || '' }}
+        run: |
+          if [[ -n "$BASE" && "$BASE" != 0000000000000000000000000000000000000000 ]]; then
+            python tools/miri.py check --base "$BASE"
+          else
+            python tools/miri.py check
+          fi
+          python -X warn_default_encoding -W error::EncodingWarning -m unittest discover -s tools
+      - name: Check local files in Edge or Chrome and Firefox
+        env:
+          NODE_PATH: ${{ runner.temp }}/miri-tests/node_modules
+          BROWSER: ${{ runner.os == 'Windows' && 'msedge' || 'chrome' }}
+        run: |
+          npm install --prefix "$RUNNER_TEMP/miri-tests" --ignore-scripts --no-audit --no-fund --no-save playwright-core@1.61.1 katex@0.19.1
+          node tools/render_math.cjs --check
+          node tools/test_reader.cjs "$BROWSER"
+          node "$NODE_PATH/playwright-core/cli.js" install firefox
+          node tools/test_reader.cjs firefox

@@ -1,0 +1,26 @@
+{
+  "id": "R-WHXIU7QZ",
+  "module": "T-UN2F9END",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-RSA1B2TN",
+          "use": "Both uniform estimates, including pathwise localization and product recovery."
+        },
+        {
+          "id": "R-2264Q2TH",
+          "use": "Continuity of dual energy on entropy sublevels."
+        },
+        {
+          "id": "R-WKMISS1Z",
+          "use": "Unrestricted limiting triples, faces and integrability thresholds."
+        },
+        {
+          "id": "R-P5K5D0FT",
+          "use": "Strict graph bounds and the variational argument for near optimizers."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "R-08634HP5",
+  "module": "T-UN2F9END",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-ZZYV3AAU",
+          "use": "Use unrestricted lower bounds and recovery separately on both factors and on the product."
+        },
+        {
+          "id": "R-QFO596LY",
+          "use": "Identify the limits with the normalized dual Monge–Ampère energies."
+        }
+      ]
+    }
+  }
+}

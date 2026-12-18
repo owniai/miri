@@ -1,0 +1,14 @@
+{
+  "id": "R-K0C7P7RH",
+  "module": "A-Q7AB76B6",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-Z9FJJT9V",
+          "use": "Use the five-point stationary phase expansion, including all three nonzero critical amplitudes, not merely existence of zeros."
+        }
+      ]
+    }
+  }
+}

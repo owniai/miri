@@ -1,0 +1,26 @@
+{
+  "id": "R-SFXWB7QH",
+  "module": "A-Q7AB76B6",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-EENHF3WK",
+          "use": "Strict centered entropy margin and orbit properness for KE pairs."
+        },
+        {
+          "id": "R-GZVC1KMY",
+          "use": "Entropy comparison, independent recovery and the centered determinant moment."
+        },
+        {
+          "id": "R-ZOSZJM6R",
+          "use": "Uniform hyperplane inverse moments after lifting to a resolution."
+        },
+        {
+          "id": "R-O70N2B10",
+          "use": "Use the joint energy graph LDP at zero tilt for a klt pair."
+        }
+      ]
+    }
+  }
+}

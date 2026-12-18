@@ -1,0 +1,30 @@
+{
+  "id": "R-81GNHYBD",
+  "module": "T-FHXHTAH9",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-N7AEA5S7",
+          "use": "Admissible cones and the finite optimal list with ordinary weight shift."
+        },
+        {
+          "id": "R-L2D9NJNE",
+          "use": "Ordinary reflexive bundles, maximal weights and marked slice."
+        },
+        {
+          "id": "R-6GEZ2NN3",
+          "use": "Centring via representations and coordinate flag adjunction."
+        },
+        {
+          "id": "R-OHBCVKSQ",
+          "use": "Marked localization on asymptotically full subsystems."
+        },
+        {
+          "id": "R-QJOC2GXO",
+          "use": "Product upper bound."
+        }
+      ]
+    }
+  }
+}

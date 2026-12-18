@@ -1,0 +1,14 @@
+{
+  "id": "R-FBUN0VLA",
+  "module": "Q-3QCHK7NF",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-BO9VIXOR",
+          "use": "Transfer finite generation of the localized initial calculation to the section ring."
+        }
+      ]
+    }
+  }
+}

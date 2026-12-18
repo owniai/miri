@@ -1,0 +1,18 @@
+{
+  "id": "R-FIWMCX1V",
+  "module": "T-UN2F9END",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-BEYNNCAQ",
+          "use": "Use the compact graph bound, energy range, continuity and perturbations, independent recovery and the uniform lower bound for the actual determinant energy."
+        },
+        {
+          "id": "R-VBLC4HZM",
+          "use": "Convert the shell mass and conditional empirical rate into total variation convergence of the fixed marginals."
+        }
+      ]
+    }
+  }
+}

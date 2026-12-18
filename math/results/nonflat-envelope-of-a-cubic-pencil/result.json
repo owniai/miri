@@ -1,0 +1,18 @@
+{
+  "id": "R-AFF4QIIJ",
+  "module": "Q-Q4P5TQK7",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-HWK88UY5",
+          "use": "Compute the positive divisorial coefficients from the restriction degrees and extend the order inequalities to psh tests."
+        },
+        {
+          "id": "R-GIAW0UKP",
+          "use": "Bound the orders of the envelope at the first divisor and the nine new divisors, and use the extremal inequality on the pencil generators."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "R-ZXWOD1SB",
+  "module": "Q-CNQWSUGO",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-O70N2B10",
+          "use": "The abscissa of finiteness of the pressure equals both limiting thresholds on klt Fanos."
+        },
+        {
+          "id": "R-0743C3J7",
+          "use": "Identify the limiting basis threshold with the divisorial stability threshold."
+        },
+        {
+          "id": "R-W1JI7YHV",
+          "use": "Conditional dual energy and equality for independent laws."
+        }
+      ]
+    }
+  }
+}

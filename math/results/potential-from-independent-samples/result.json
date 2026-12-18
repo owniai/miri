@@ -1,0 +1,26 @@
+{
+  "id": "R-QSBUE0WG",
+  "module": "Q-NDK3SZD9",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-Q8D07CLI",
+          "use": "Mixed integrability, convergence of the means and continuity of the centering functional."
+        },
+        {
+          "id": "R-ZZYV3AAU",
+          "use": "Heat recovery for the possibly singular equilibrium measures in the supporting inequality."
+        },
+        {
+          "id": "R-QFO596LY",
+          "use": "Envelope energy, its derivative and its dual."
+        },
+        {
+          "id": "R-ZOSZJM6R",
+          "use": "Compactness in all finite powers."
+        }
+      ]
+    }
+  }
+}

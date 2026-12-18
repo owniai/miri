@@ -1,0 +1,14 @@
+{
+  "id": "R-N1THKI5I",
+  "module": "Q-3H5Q4TPV",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-B1MF01HU",
+          "use": "Use quantitative local bounds off the closed orbit of the fivefold base and global strict stability of the branch in the exceptional model-quadric case."
+        }
+      ]
+    }
+  }
+}

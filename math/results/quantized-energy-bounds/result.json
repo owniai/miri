@@ -1,0 +1,14 @@
+{
+  "id": "R-2264Q2TH",
+  "module": "T-UN2F9END",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-ZOSZJM6R",
+          "use": "Exponential moments for linear control in entropy and the smooth dual tests."
+        }
+      ]
+    }
+  }
+}

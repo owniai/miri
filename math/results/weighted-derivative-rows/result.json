@@ -1,0 +1,22 @@
+{
+  "id": "R-SSY0TIIU",
+  "module": "T-FHXHTAH9",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-HS5BF6ZA",
+          "use": "Obtain prices and exchange inequalities on the finite set."
+        },
+        {
+          "id": "R-JVTH2G3M",
+          "use": "Use the bracket and projection properties."
+        },
+        {
+          "id": "R-BJPL3NT2",
+          "use": "Use full rank to choose finite single-point bases."
+        }
+      ]
+    }
+  }
+}

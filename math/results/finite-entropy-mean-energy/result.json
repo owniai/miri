@@ -1,0 +1,22 @@
+{
+  "id": "R-Q8D07CLI",
+  "module": "T-UN2F9END",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-ZZYV3AAU",
+          "use": "Bounded-density convergence and the lower bound for empirical limits."
+        },
+        {
+          "id": "R-QFO596LY",
+          "use": "Identifies the limit and the slice potentials for holomorphic determinants."
+        },
+        {
+          "id": "R-ZOSZJM6R",
+          "use": "Provides uniform integrability against finite-entropy densities."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": "R-5OIZ8QSN",
+  "module": "Q-EGOC1SBM",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-WGJFCTM8",
+          "use": "Control the interaction uniformly in both shifts."
+        },
+        {
+          "id": "R-T0TP8NUB",
+          "use": "Identify the angular minimizers and logistic profile."
+        },
+        {
+          "id": "R-PAPI18RK",
+          "use": "Transfer between regular fibres and tubes."
+        },
+        {
+          "id": "R-S4VYZ1FP",
+          "use": "Obtain the lower bound at graph targets."
+        }
+      ]
+    }
+  }
+}

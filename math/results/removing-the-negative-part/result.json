@@ -1,0 +1,18 @@
+{
+  "id": "R-6GDTHMA5",
+  "module": "Q-0HAMZ4Q6",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-GIQX6AIM",
+          "use": "Use the positive part and the dimensions of the summands on the projective bundle."
+        },
+        {
+          "id": "R-J7EC66OV",
+          "use": "Bound a boundary coefficient after adding the ample class H by the determinant of its positive definite matrix."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": "R-I1RCMAWP",
+  "module": "Q-SUI3OJPY",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-ZRZ7JMWE",
+          "use": "Construct the strict semistable deformation, its parameter projection and its anticanonical character."
+        },
+        {
+          "id": "R-FASHHQF8",
+          "use": "Integrate in the scalar and semisimple directions at each large degree."
+        },
+        {
+          "id": "R-6GEZ2NN3",
+          "use": "Apply the fixed-degree criterion again to the product deformation."
+        },
+        {
+          "id": "R-L2D9NJNE",
+          "use": "Lift the product parameter map to the affine slice and identify the stabilizer."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "R-GANW0YS9",
+  "module": "T-UN2F9END",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-WM08P1XJ",
+          "use": "Provides the positive matrix $P$, normalized jets and nonnegative depth levels."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "R-5YNZ37HC",
+  "module": "Q-5HT4VRZE",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-YKBE6GL2",
+          "use": "Use the explicit chamber cubic, the positive cone and the integral changes of basis."
+        }
+      ]
+    }
+  }
+}

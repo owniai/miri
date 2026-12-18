@@ -1,0 +1,58 @@
+{
+  "id": "R-P1FARDBS",
+  "module": "T-UN2F9END",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-81GNHYBD",
+          "use": "Resolved group geometry, threshold formula, transverse exponents and frame multiplicity."
+        },
+        {
+          "id": "R-GZVC1KMY",
+          "use": "Independent recovery at fixed parameters and the sparse selection and conditioning arguments with exponentially integrable chart losses."
+        },
+        {
+          "id": "R-WM08P1XJ",
+          "use": "Coordinate change for logarithmic minors and jet block capacity with the uniform modifications given here."
+        },
+        {
+          "id": "R-L2D9NJNE",
+          "use": "Algebraic slice and equivariant ordinary section frames in all high degrees."
+        },
+        {
+          "id": "R-ZOSZJM6R",
+          "use": "Exponential integrability on the fixed projective base of a finite projection."
+        },
+        {
+          "id": "R-QFO596LY",
+          "use": "Gram limits on fixed resolutions for continuous obstacles, including the pullback of a smooth ambient weight."
+        },
+        {
+          "id": "R-6GEZ2NN3",
+          "use": "The centering minimization and incidence band, in the marked form justified by the boundary table."
+        },
+        {
+          "id": "R-W1JI7YHV",
+          "use": "Disintegration of the product energy for an additional strictly subcritical factor."
+        },
+        {
+          "id": "R-O70N2B10",
+          "use": "Identify the first entropy threshold for the product assertion."
+        },
+        {
+          "id": "R-0743C3J7",
+          "use": "The limiting basis threshold is the divisorial stability threshold."
+        },
+        {
+          "id": "R-GVFGINUQ",
+          "use": "Pass from klt on limiting fibres to a uniform bound at each fixed order, also for the one-point density moments."
+        },
+        {
+          "id": "R-MFJE6KV1",
+          "use": "Convexity along auxiliary matrix paths and plurisubharmonicity on the open group after pullback to a fixed product."
+        }
+      ]
+    }
+  }
+}

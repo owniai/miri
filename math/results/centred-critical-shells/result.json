@@ -1,0 +1,22 @@
+{
+  "id": "R-PBR9MLKV",
+  "module": "Q-93N56GU9",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-TOZ6TBCJ",
+          "use": "Identify the critical right-shell exponent and its unique optimizer among the KE laws."
+        },
+        {
+          "id": "R-BEYNNCAQ",
+          "use": "Use the higher-energy perturbation with additional linear constraints and the Hilbert volume comparison."
+        },
+        {
+          "id": "R-S4VYZ1FP",
+          "use": "Apply the zero-tilt centered graph bounds to probability mixtures over the shrinking moment balls."
+        }
+      ]
+    }
+  }
+}

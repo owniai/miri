@@ -1,0 +1,22 @@
+{
+  "id": "R-SSR0OK7W",
+  "module": "T-25G0W81X",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-AYS9WCR4",
+          "use": "Normalized tangent coordinates, common initial generators and the finite-relation argument."
+        },
+        {
+          "id": "R-D0G9UELL",
+          "use": "Finite isolation of Kollár valuations."
+        },
+        {
+          "id": "R-O15SD0XT",
+          "use": "Common isolation implies subdivision by realizing models."
+        }
+      ]
+    }
+  }
+}

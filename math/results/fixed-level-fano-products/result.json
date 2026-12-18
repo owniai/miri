@@ -1,0 +1,14 @@
+{
+  "id": "R-6PCK6E9W",
+  "module": "T-FHXHTAH9",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-7J2VSFX8",
+          "use": "Bound the threshold of the coefficient ideal on the product of the base factors, with one group for each basis section on the fibre."
+        }
+      ]
+    }
+  }
+}

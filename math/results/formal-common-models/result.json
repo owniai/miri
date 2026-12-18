@@ -1,0 +1,14 @@
+{
+  "id": "R-3M5G1LFF",
+  "module": "T-25G0W81X",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-46DRT9QM",
+          "use": "The bounded common complement provides one index for every primary approximation and one function at that index."
+        }
+      ]
+    }
+  }
+}

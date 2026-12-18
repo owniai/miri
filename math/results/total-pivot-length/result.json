@@ -1,0 +1,18 @@
+{
+  "id": "R-F937OM0S",
+  "module": "T-FHXHTAH9",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-JVTH2G3M",
+          "use": "Use the projected rank estimate."
+        },
+        {
+          "id": "R-WML7MFS8",
+          "use": "Inject the successive images into surviving pivots."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "R-GPQ7OA2Q",
+  "module": "Q-C70KXLDA",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-P3TZHY58",
+          "use": "Rational strict dominators and propagation on finitely generated family members, Gauss transfer, complexity two, unit rank, maximal dominators and product initials."
+        },
+        {
+          "id": "R-AYS9WCR4",
+          "use": "The segment case, tangential comparison with a finitely generated upper direction and finite-cover transfer."
+        },
+        {
+          "id": "R-D0G9UELL",
+          "use": "Kollár valuations are maximal. A complemented maximal valuation with finitely generated initials is Kollár."
+        },
+        {
+          "id": "R-O15SD0XT",
+          "use": "Pass from common initial generators to a triangulation realized by Kollár models."
+        },
+        {
+          "id": "R-SSR0OK7W",
+          "use": "Only the local-to-global argument beginning with common affine isolators on each link and ending with the limiting-order construction."
+        }
+      ]
+    }
+  }
+}

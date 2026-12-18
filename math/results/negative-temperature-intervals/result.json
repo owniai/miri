@@ -1,0 +1,54 @@
+{
+  "id": "R-QVFO2EEC",
+  "module": "Q-S2YXBNR4",
+  "proofs": {
+    "main": {
+      "parts": {
+        "a": [
+          {
+            "id": "R-YO63WHT5",
+            "use": "Determine both scalar support values."
+          },
+          {
+            "id": "R-WHXIU7QZ",
+            "use": "Apply the ambient graph theorem."
+          }
+        ],
+        "b": [
+          {
+            "id": "R-QVFO2EEC.a",
+            "use": "Start with the two reference bounds."
+          },
+          {
+            "id": "R-QFO596LY",
+            "use": "Compute the orthonormal basis change."
+          }
+        ],
+        "c": [
+          {
+            "id": "R-YO63WHT5",
+            "use": "Identify the supercritical direction."
+          },
+          {
+            "id": "R-WHXIU7QZ",
+            "use": "Use the divergent half of the joint comparison."
+          },
+          {
+            "id": "R-2264Q2TH",
+            "use": "Preserve energy under smooth approximation on entropy sublevels."
+          }
+        ],
+        "d": [
+          {
+            "id": "R-QVFO2EEC.b",
+            "use": "Use the result at every temperature on the admissible side."
+          },
+          {
+            "id": "R-QVFO2EEC.c",
+            "use": "Choose one counterexample temperature if the interval crosses the cutoff."
+          }
+        ]
+      }
+    }
+  }
+}

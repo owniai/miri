@@ -1,0 +1,14 @@
+{
+  "id": "R-I570DK26",
+  "module": "T-25G0W81X",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-7M35YB50",
+          "use": "Apply the strong form of the conjecture on the resolved regular local ring."
+        }
+      ]
+    }
+  }
+}

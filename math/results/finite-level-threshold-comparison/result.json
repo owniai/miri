@@ -1,0 +1,29 @@
+{
+  "id": "R-IU8G4KXR",
+  "module": "T-FHXHTAH9",
+  "proofs": {
+    "main": {
+      "parts": {
+        "a": [],
+        "b": [
+          {
+            "id": "R-JVTH2G3M",
+            "use": "Select a lattice with $Ce\\le Q$."
+          },
+          {
+            "id": "R-BJPL3NT2",
+            "use": "Bound the single-point costs."
+          },
+          {
+            "id": "R-SSY0TIIU",
+            "use": "Control initial transversal orders."
+          },
+          {
+            "id": "R-F937OM0S",
+            "use": "Bound the slopes for almost every penalty."
+          }
+        ]
+      }
+    }
+  }
+}

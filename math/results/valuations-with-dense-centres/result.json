@@ -1,0 +1,14 @@
+{
+  "id": "R-5B1ZH0O8",
+  "module": "Q-J0XQOUY6",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-B1F7SVFI",
+          "use": "Ensure all formal iterates of the initial line are realized on the same target."
+        }
+      ]
+    }
+  }
+}

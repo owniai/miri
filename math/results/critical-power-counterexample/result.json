@@ -1,0 +1,18 @@
+{
+  "id": "R-LOT3UQ58",
+  "module": "Q-AAMQYSQE",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-YKBE6GL2",
+          "use": "Estimate the threefold volume by the shortest lattice value uniformly in the chamber."
+        },
+        {
+          "id": "R-VJAMNZPA",
+          "use": "Transfer the estimates to every sufficiently positive fixed section twist."
+        }
+      ]
+    }
+  }
+}

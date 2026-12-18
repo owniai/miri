@@ -1,0 +1,18 @@
+{
+  "id": "R-PMWR6QPL",
+  "module": "Q-77NSXT7C",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-QVFO2EEC.b",
+          "use": "The unnormalized subcritical free energy in the orthonormal convention."
+        },
+        {
+          "id": "R-9DISV64S",
+          "use": "Smooth KE double planes with finite automorphism group at small rational parameters."
+        }
+      ]
+    }
+  }
+}

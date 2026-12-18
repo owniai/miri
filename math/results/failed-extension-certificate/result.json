@@ -1,0 +1,14 @@
+{
+  "id": "R-7G0GLGWL",
+  "module": "T-25G0W81X",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-5EWYXAQK",
+          "use": "Convert the Gauss radius bound into a discrepancy bound, including when the intermediate semivaluation has a kernel."
+        }
+      ]
+    }
+  }
+}

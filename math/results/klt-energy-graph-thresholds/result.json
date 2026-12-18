@@ -1,0 +1,18 @@
+{
+  "id": "R-O70N2B10",
+  "module": "T-UN2F9END",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-QJOC2GXO",
+          "use": "The iid entropy slope equals the reciprocal basis threshold."
+        },
+        {
+          "id": "R-GZVC1KMY",
+          "use": "Uniform comparison of joint and iid laws."
+        }
+      ]
+    }
+  }
+}

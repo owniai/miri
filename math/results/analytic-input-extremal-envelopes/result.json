@@ -1,0 +1,26 @@
+{
+  "id": "R-KJ9MH6QI",
+  "module": "Q-73UAN72M",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-HWK88UY5",
+          "use": "Identify the full functional of the analytic input as a positive sum of primitive Rees orders."
+        },
+        {
+          "id": "R-GIAW0UKP",
+          "use": "Compute the divisorial orders of the envelope and bound its type in the cubic example."
+        },
+        {
+          "id": "R-BBIVYPXK",
+          "use": "Apply the iterated kernel formula to the full functional on the given domain."
+        },
+        {
+          "id": "R-XHL679SQ",
+          "use": "Use the analytic input with two orders and exclude analytic type for the shifted rational radial weight."
+        }
+      ]
+    }
+  }
+}

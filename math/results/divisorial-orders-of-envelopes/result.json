@@ -1,0 +1,14 @@
+{
+  "id": "R-GIAW0UKP",
+  "module": "T-445XMJ68",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-HWK88UY5",
+          "use": "Pass the divisorial inequality from logarithms of single functions to all psh tests."
+        }
+      ]
+    }
+  }
+}

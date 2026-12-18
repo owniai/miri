@@ -1,0 +1,18 @@
+{
+  "id": "R-EENHF3WK",
+  "module": "Q-SBFRU1BS",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-O70N2B10",
+          "use": "Global threshold and entropy slope, including all positive parameters strictly below one under global semistability."
+        },
+        {
+          "id": "R-D1NK0QN9",
+          "use": "The fixed small-band moment bound and uniform conditioned recovery estimates in its proof."
+        }
+      ]
+    }
+  }
+}

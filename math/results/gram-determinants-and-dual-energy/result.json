@@ -1,0 +1,14 @@
+{
+  "id": "R-QFO596LY",
+  "module": "T-UN2F9END",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-ZZYV3AAU",
+          "use": "Converts the pressure limit and differentiability into recovery for the dual energy."
+        }
+      ]
+    }
+  }
+}

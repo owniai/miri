@@ -1,0 +1,14 @@
+{
+  "id": "R-WML7MFS8",
+  "module": "T-FHXHTAH9",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-SSY0TIIU",
+          "use": "Use the weighted coordinates and reduction by length."
+        }
+      ]
+    }
+  }
+}

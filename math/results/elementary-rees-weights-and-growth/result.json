@@ -1,0 +1,26 @@
+{
+  "id": "R-8IWXPKYA",
+  "module": "Q-YEZWJGQ1",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-HWK88UY5",
+          "use": "Take the individual positive Rees summands and use the Rees minimum to compute type relative to the original weight."
+        },
+        {
+          "id": "R-GIAW0UKP",
+          "use": "Apply the finite-maximum lower bound for a divisorial order of the single-summand envelope."
+        },
+        {
+          "id": "R-BBIVYPXK",
+          "use": "Compute the Green representative by the regularized kernel limit with a single summand."
+        },
+        {
+          "id": "R-XHL679SQ",
+          "use": "Use the cubic input and the obstruction for the unshifted order of radial weight nine."
+        }
+      ]
+    }
+  }
+}

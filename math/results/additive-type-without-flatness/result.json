@@ -1,0 +1,18 @@
+{
+  "id": "R-WYFDVUYB",
+  "module": "Q-WPTFDNDS",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-7XTG5E1I",
+          "use": "Use the two plane maps to normalize the mass of the logarithmic models and obtain maximality for the auxiliary weights."
+        },
+        {
+          "id": "R-RUT3CM4O",
+          "use": "Use the decreasing truncations and their summable errors for the two sublevel inclusions, then the Poisson bound in the auxiliary coordinates."
+        }
+      ]
+    }
+  }
+}

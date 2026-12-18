@@ -1,0 +1,14 @@
+{
+  "id": "R-HOWHTXXS",
+  "module": "Q-K73UTKC3",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-J7EC66OV",
+          "use": "Compute the threshold on an elliptic square and obtain ample approximants."
+        }
+      ]
+    }
+  }
+}

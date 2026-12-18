@@ -1,0 +1,26 @@
+{
+  "id": "R-JX5WM0SO",
+  "module": "Q-Y1DXR0MB",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-V32XQH3S",
+          "use": "The normalized Fekete criterion."
+        },
+        {
+          "id": "R-Q8D07CLI",
+          "use": "Mean-energy convergence for each system."
+        },
+        {
+          "id": "R-M6T3UZLP",
+          "use": "The simultaneous product construction and positive-temperature bounds."
+        },
+        {
+          "id": "R-QFO596LY",
+          "use": "Identifies the geometric dual energies."
+        }
+      ]
+    }
+  }
+}

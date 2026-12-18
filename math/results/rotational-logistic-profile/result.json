@@ -1,0 +1,14 @@
+{
+  "id": "R-T0TP8NUB",
+  "module": "T-UN2F9END",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-WGJFCTM8",
+          "use": "Control logarithmic singularities at finite entropy."
+        }
+      ]
+    }
+  }
+}

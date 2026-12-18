@@ -1,0 +1,14 @@
+{
+  "id": "R-USRC18A2",
+  "module": "Q-WPRCOJLG",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-QJOC2GXO",
+          "use": "Product valuation upper bound of the determinant threshold by its basis threshold."
+        }
+      ]
+    }
+  }
+}

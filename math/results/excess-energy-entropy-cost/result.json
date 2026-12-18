@@ -1,0 +1,22 @@
+{
+  "id": "R-ZTS70P35",
+  "module": "T-UN2F9END",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-WKMISS1Z",
+          "use": "Barycenter description, realization of limiting triples and the face gauge."
+        },
+        {
+          "id": "R-WHXIU7QZ",
+          "use": "Applicability to unrestricted product laws."
+        },
+        {
+          "id": "R-YO63WHT5",
+          "use": "Scalar support in terms of divisorial expected vanishing."
+        }
+      ]
+    }
+  }
+}

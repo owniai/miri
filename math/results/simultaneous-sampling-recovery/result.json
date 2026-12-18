@@ -1,0 +1,14 @@
+{
+  "id": "R-ZZYV3AAU",
+  "module": "T-UN2F9END",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-DT0OGD6S",
+          "use": "Uniform matching, a common lower bound and the heat bias for bounded densities."
+        }
+      ]
+    }
+  }
+}

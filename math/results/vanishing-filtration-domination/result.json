@@ -1,0 +1,14 @@
+{
+  "id": "R-76J3MKFD",
+  "module": "T-MQ739QIA",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-QFO596LY",
+          "use": "Normalized log Gram asymptotics on the subspace of negligible relative codimension."
+        }
+      ]
+    }
+  }
+}

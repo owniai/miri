@@ -1,0 +1,14 @@
+{
+  "id": "R-R75KOBX6",
+  "module": "Q-GLT3NNCV",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-MY18RSDC",
+          "use": "Corrected klt approximations and local lc realization for finite unions of exact sequence centers."
+        }
+      ]
+    }
+  }
+}

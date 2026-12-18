@@ -1,0 +1,18 @@
+{
+  "id": "R-Z8KSNS3C",
+  "module": "T-25G0W81X",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-7G0GLGWL",
+          "use": "A failed extension yields finitely many strict inequalities which persist under the chosen subnet."
+        },
+        {
+          "id": "R-5EWYXAQK",
+          "use": "Compute the exact discrepancy loss under Gauss truncation and bound discrepancies at the limit."
+        }
+      ]
+    }
+  }
+}

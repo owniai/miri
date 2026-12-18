@@ -1,0 +1,14 @@
+{
+  "id": "R-R32G2MA0",
+  "module": "Q-8IVCHK5M",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-GIQX6AIM",
+          "use": "Use the two orders along the first coordinate divisor with the same fixed ample twist."
+        }
+      ]
+    }
+  }
+}

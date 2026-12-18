@@ -1,0 +1,14 @@
+{
+  "id": "R-O15SD0XT",
+  "module": "T-25G0W81X",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-D0G9UELL",
+          "use": "Common initial generators isolate Kollár valuations after adjoining generators of the maximal ideal."
+        }
+      ]
+    }
+  }
+}

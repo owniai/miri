@@ -1,0 +1,14 @@
+{
+  "id": "R-4LIH7O05",
+  "module": "Q-K2ILA7FL",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-ACJBAUWU",
+          "use": "Use the log Fano surface, its group, finite masses, log volume density and contraction formula for the energy."
+        }
+      ]
+    }
+  }
+}

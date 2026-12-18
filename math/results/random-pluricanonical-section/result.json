@@ -1,0 +1,22 @@
+{
+  "id": "R-FQMKFI49",
+  "module": "A-SSQKXN4L",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-YTVZ6XHM",
+          "use": "Convergence of random section masses and divisor currents on each resolved component with the canonical density."
+        },
+        {
+          "id": "R-76J3MKFD",
+          "use": "Identify the finite-integral subspace and compute the rank proportions."
+        },
+        {
+          "id": "R-BC66FZLT",
+          "use": "Continuity and semipositivity of the projective weights used in the block disintegration."
+        }
+      ]
+    }
+  }
+}

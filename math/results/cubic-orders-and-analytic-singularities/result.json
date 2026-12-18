@@ -1,0 +1,14 @@
+{
+  "id": "R-XHL679SQ",
+  "module": "T-445XMJ68",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-HWK88UY5",
+          "use": "Use the minimum over Rees orders to test analyticity and the intersection formula to compute the two positive coefficients."
+        }
+      ]
+    }
+  }
+}

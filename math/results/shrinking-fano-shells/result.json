@@ -1,0 +1,18 @@
+{
+  "id": "R-CIEJGL4J",
+  "module": "Q-03KND6W0",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-TOZ6TBCJ",
+          "use": "Use the klt power bounds and the exact-energy optimizer identified for the fixed Fano right shell."
+        },
+        {
+          "id": "R-FIWMCX1V",
+          "use": "Apply the mass formula and conditional rate for positive-energy shrinking intervals."
+        }
+      ]
+    }
+  }
+}

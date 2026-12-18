@@ -1,0 +1,18 @@
+{
+  "id": "R-85S4E2BL",
+  "module": "Q-YX8OK6KN",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-46DRT9QM",
+          "use": "A single complement contains all computing valuations, including nondiscrete ones, on every further resolution."
+        },
+        {
+          "id": "R-4JWSHFMK",
+          "use": "Contractibility of each finite-level discrepancy sublevel for a primary ideal."
+        }
+      ]
+    }
+  }
+}

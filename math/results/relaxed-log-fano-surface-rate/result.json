@@ -1,0 +1,18 @@
+{
+  "id": "R-3R3CMHBD",
+  "module": "T-UN2F9END",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-ACJBAUWU",
+          "use": "Use finite positive masses, the uniform box and line-factor estimates, radial shifts of the determinant and dual energy, and the Gram comparison."
+        },
+        {
+          "id": "R-WHXIU7QZ",
+          "use": "Use zero-tilt graph bounds for the smooth reference on translated pieces and for the original reference in the open lower bound."
+        }
+      ]
+    }
+  }
+}

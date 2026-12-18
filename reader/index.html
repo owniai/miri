@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Miri · Proof reader</title>
+  <link rel="stylesheet" href="assets/katex.css">
+  <link rel="stylesheet" href="assets/reader.css">
+  <script defer src="assets/data.js"></script>
+  <script defer src="assets/math.js"></script>
+  <script defer src="assets/reader.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="mast">
+      <div class="brand"><i>Miri</i> <span>Proof reader</span></div>
+      <button type="button" id="mobile-back" class="back" hidden>Results</button>
+      <button type="button" id="open-search" aria-label="Search" aria-controls="finder" aria-expanded="false" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+      </button>
+      <button type="button" id="open-menu" aria-haspopup="dialog">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        <span id="menu-label">Collections</span>
+      </button>
+    </div>
+    <nav id="finder" aria-label="Find a result">
+      <label class="search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+        <input id="search" type="search" aria-label="Search all collections by ID, subject, keyword or reference" aria-keyshortcuts="/" placeholder="Search all collections" autocomplete="off" spellcheck="false" enterkeyhint="search">
+        <kbd aria-hidden="true">/</kbd>
+      </label>
+      <label class="picker">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h4m4 0h10M3 17h10m4 0h4"/><circle cx="9" cy="7" r="2"/><circle cx="15" cy="17" r="2"/></svg>
+        <span id="msc-label" aria-hidden="true">MSC 2020</span>
+        <select id="msc" aria-label="MSC 2020 · all collections"><option value="">All subjects</option></select>
+      </label>
+      <label class="picker quick">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16M4 12h8M4 19h6m6-10 5 5-5 5"/></svg>
+        <span aria-hidden="true">Jump to</span>
+        <select id="goal" aria-label="Jump to a result or proof" disabled></select>
+      </label>
+    </nav>
+  </header>
+  <div class="layout">
+    <div id="rail">
+      <nav id="outline" aria-label="Reader navigation">
+        <div id="browse-nav">
+          <div class="caption">Collections</div>
+          <div id="categories" role="group" aria-label="Collections"></div>
+          <div class="caption" id="topics-label">Topics</div>
+          <div id="topic-links"></div>
+        </div>
+        <div id="proof-nav" hidden>
+          <button id="catalogue-link" type="button" class="back">Results</button>
+          <div class="caption">On this page</div>
+          <div id="sections"></div>
+          <div class="caption">Source files</div>
+          <div id="statement-link"></div>
+          <div id="proof-link"></div>
+        </div>
+      </nav>
+    </div>
+    <main id="main" tabindex="-1">
+      <p id="empty" role="status">Reader data unavailable. Keep the reader folder intact.</p>
+      <section id="catalogue" aria-labelledby="catalogue-title" hidden>
+        <div class="between heading">
+          <h1 id="catalogue-title" tabindex="-1">Results</h1>
+          <span id="total" class="muted" aria-live="polite" aria-atomic="true"></span>
+        </div>
+        <div id="filters" class="row"></div>
+        <div id="topics"></div>
+      </section>
+      <article id="result" hidden>
+        <section id="statement" aria-labelledby="title" tabindex="-1">
+          <div class="between"><span class="caption">Statement</span><span id="claim-id"></span></div>
+          <h1 id="title" tabindex="-1"></h1>
+          <div id="module" class="row"></div>
+          <div id="result-msc"></div>
+          <div id="alerts" role="status"></div>
+          <div id="question"></div>
+          <div id="setting"></div>
+          <div id="intro"></div>
+        </section>
+        <section id="argument" aria-labelledby="proof-title" tabindex="-1">
+          <div id="proof" class="row" role="group" aria-label="Choose a proof"></div>
+          <details id="body-proof" open>
+            <summary id="source"><h2 id="proof-title">Proof</h2></summary>
+            <div id="key"></div>
+            <div id="context"></div>
+          </details>
+          <div id="users"></div>
+        </section>
+        <section id="references" aria-labelledby="refs-title" tabindex="-1" hidden>
+          <h2 id="refs-title">Public references</h2>
+          <div id="refs"></div>
+        </section>
+        <section id="inputs" aria-labelledby="label" tabindex="-1">
+          <div class="between"><h2 id="label">Direct inputs</h2><span id="hint" class="muted"></span></div>
+          <div id="immediate"></div>
+        </section>
+        <section id="route" aria-labelledby="order-title" tabindex="-1">
+          <div class="between"><h2 id="order-title">Proof route</h2><span id="number" class="muted" aria-live="polite"></span></div>
+          <div id="known" class="row"></div>
+          <ol id="path"></ol>
+        </section>
+      </article>
+    </main>
+  </div>
+  <dialog id="menu" aria-labelledby="menu-label">
+    <button type="button" id="close-menu" aria-label="Close menu" autofocus>×</button>
+  </dialog>
+  <div id="notice" role="status"></div>
+</body>
+</html>

@@ -1,0 +1,14 @@
+{
+  "id": "R-7M35YB50",
+  "module": "Q-A2T1SSE0",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-Z8KSNS3C",
+          "use": "Use the uniform lower bound and one protected generator of the auxiliary ideal."
+        }
+      ]
+    }
+  }
+}

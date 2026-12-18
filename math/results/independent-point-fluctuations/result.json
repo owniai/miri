@@ -1,0 +1,18 @@
+{
+  "id": "R-CY51JBU5",
+  "module": "T-UN2F9END",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-QSBUE0WG",
+          "use": "First projection limit and concavity of the product mean."
+        },
+        {
+          "id": "R-ZOSZJM6R",
+          "use": "Slice compactness in square mean and a uniform small exponential moment."
+        }
+      ]
+    }
+  }
+}

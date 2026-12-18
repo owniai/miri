@@ -1,0 +1,26 @@
+{
+  "id": "R-EN2J6OPZ",
+  "module": "T-FHXHTAH9",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-O70N2B10",
+          "use": "Strictness at large degrees in the uniformly stable branch."
+        },
+        {
+          "id": "R-0743C3J7",
+          "use": "Identification of the limit of basis thresholds with the valuative threshold."
+        },
+        {
+          "id": "R-N7AEA5S7",
+          "use": "Matching of optimal divisors and usable cocharacters, including the ordinary weight shift."
+        },
+        {
+          "id": "R-81GNHYBD",
+          "use": "Boundary-table integrability criterion and the product upper bound."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "R-XUROWRET",
+  "module": "Q-ELV4IUAS",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-LXCDW2R3",
+          "use": "Apply the quotient estimate at arbitrarily negative levels and exhaust the finite locus."
+        }
+      ]
+    }
+  }
+}

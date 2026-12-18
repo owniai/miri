@@ -1,0 +1,18 @@
+{
+  "id": "R-TOZ6TBCJ",
+  "module": "Q-03KND6W0",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-BEYNNCAQ",
+          "use": "Use continuity of energy on entropy sublevels and its affine change under a change of reference."
+        },
+        {
+          "id": "R-XH73ZCRI",
+          "use": "Apply the fixed-window volume and conditional rate to the closed-shell optimizer, including the open lower bound."
+        }
+      ]
+    }
+  }
+}

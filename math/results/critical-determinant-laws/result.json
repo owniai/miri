@@ -1,0 +1,34 @@
+{
+  "id": "R-85JOMVK3",
+  "module": "T-UN2F9END",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-GZVC1KMY",
+          "use": "Conditional comparison including the frozen-label entropy accounting in its proof, and independent recovery on a resolution."
+        },
+        {
+          "id": "R-O70N2B10",
+          "use": "Threshold convergence, the subcritical graph bound including zero tilt, and comparison of adapted and smooth Hilbert volumes for klt pairs."
+        },
+        {
+          "id": "R-ZOSZJM6R",
+          "use": "Exponential integrability on the resolution for normalized potentials."
+        },
+        {
+          "id": "R-QFO596LY",
+          "use": "Gram limit and metric changes on a resolution."
+        },
+        {
+          "id": "R-EENHF3WK",
+          "use": "Only the KE implication in the proof, giving reductivity and coercivity modulo the group for a klt log Fano pair."
+        },
+        {
+          "id": "R-W1JI7YHV",
+          "use": "Conditional energy inequality for product polarizations and equality on product laws, proved by tensoring Gram matrices."
+        }
+      ]
+    }
+  }
+}

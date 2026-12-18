@@ -1,0 +1,34 @@
+{
+  "id": "R-S4VYZ1FP",
+  "module": "T-UN2F9END",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-PAPI18RK",
+          "use": "Use a uniform local orbit chart in both directions."
+        },
+        {
+          "id": "R-RSA1B2TN",
+          "use": "Control the ambient coupling and independent recovery."
+        },
+        {
+          "id": "R-WKMISS1Z",
+          "use": "Convert the entropy estimates into threshold statements."
+        },
+        {
+          "id": "R-P5K5D0FT",
+          "use": "Use the graph large deviation theorem."
+        },
+        {
+          "id": "R-WHXIU7QZ",
+          "use": "Localize ambient pressure on a band."
+        },
+        {
+          "id": "R-2264Q2TH",
+          "use": "Apply the potential bound to both directions of the moment correction estimate."
+        }
+      ]
+    }
+  }
+}

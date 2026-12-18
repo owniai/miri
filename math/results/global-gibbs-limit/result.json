@@ -1,0 +1,42 @@
+{
+  "id": "R-9K5IEK0W",
+  "module": "Q-P25SDCQ0",
+  "proofs": {
+    "main": {
+      "parts": {
+        "a": [
+          {
+            "id": "R-IU8G4KXR.a",
+            "use": "Use only the product-centre lower bound."
+          }
+        ],
+        "b": [
+          {
+            "id": "R-IU8G4KXR.b",
+            "use": "Use only the derivative-row upper bound."
+          }
+        ],
+        "c": [
+          {
+            "id": "R-9K5IEK0W.a",
+            "use": "Give the lower bound for the reciprocal difference."
+          },
+          {
+            "id": "R-9K5IEK0W.b",
+            "use": "Supply the upper bound tending to zero."
+          },
+          {
+            "id": "R-0743C3J7",
+            "use": "Pass to the stable basis threshold."
+          }
+        ],
+        "d": [
+          {
+            "id": "R-9K5IEK0W.c",
+            "use": "Replace the stability threshold by the global Gibbs limit."
+          }
+        ]
+      }
+    }
+  }
+}

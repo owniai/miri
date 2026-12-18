@@ -1,0 +1,22 @@
+{
+  "id": "R-3QVJUUWC",
+  "module": "Q-97LT337G",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-RSA1B2TN",
+          "use": "Smooth joint entropy comparison with change to adapted log volume."
+        },
+        {
+          "id": "R-48ICC0CB",
+          "use": "All-free lower bound with the explicit inverse-degree error."
+        },
+        {
+          "id": "R-2264Q2TH",
+          "use": "Exponential moments used to control the energy change under centring."
+        }
+      ]
+    }
+  }
+}
