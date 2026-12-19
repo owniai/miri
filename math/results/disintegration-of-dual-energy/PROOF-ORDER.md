@@ -10,7 +10,7 @@ Read the numbered steps in order. Each premise comes before the step that uses i
 
 [Proof](proofs/main.md)
 
-**Used directly by** [R-85JOMVK3](../critical-determinant-laws/proofs/main.md), [R-P1FARDBS](../untruncated-critical-laws/proofs/main.md), [R-ZXWOD1SB](../entropy-concavity-and-backgrounds/proofs/main.md)
+**Used directly by** [R-85JOMVK3](../critical-determinant-laws/proofs/main.md), [R-P1FARDBS](../untruncated-critical-laws/proofs/main.md), [R-U9FUZHT0](../strict-entropy-on-a-ke-quotient/proofs/main.md), [R-ZXWOD1SB](../entropy-concavity-and-backgrounds/proofs/main.md)
 
 1. [Heat flow and empirical matching](../heat-flow-and-empirical-matching/proofs/main.md) `R-DT0OGD6S`
 2. [Simultaneous recovery by independent sampling](../simultaneous-sampling-recovery/proofs/main.md) `R-ZZYV3AAU`

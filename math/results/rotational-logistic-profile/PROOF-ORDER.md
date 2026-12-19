@@ -10,7 +10,7 @@ Read the numbered steps in order. Each premise comes before the step that uses i
 
 [Proof](proofs/main.md)
 
-**Used directly by** [R-5OIZ8QSN](../two-pointed-sphere-rates/proofs/main.md)
+**Used directly by** [R-5OIZ8QSN](../two-pointed-sphere-rates/proofs/main.md), [R-U9FUZHT0](../strict-entropy-on-a-ke-quotient/proofs/main.md)
 
 1. [An entropy bound by random ordering](../random-ordering-entropy-bound/proofs/main.md) `R-WGJFCTM8`
 2. [Rotational symmetry and the logistic profile](proofs/main.md) `R-T0TP8NUB`

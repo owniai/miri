@@ -45,14 +45,6 @@
 
   - [Flat area curvature converges to Weil–Petersson powers](../math/results/flat-area-comparison/proofs/main.md) `R-VHGAOMWN` — The uncut comparison requires finite area. At cusps, controlled cuts give strong convergence. For the larger class with the stated growth and one-sided curvature bounds, the sharp conditions concern weak convergence on smooth tests. At fixed order, equal logarithmic depths give a unique limit, whereas unequal depth ratios can change the boundary current. The volume is signed in the complex orientation.
 
-- [**Strict concavity · Berman, after Corollary 1.5**](../math/public-questions/strict-entropy-concavity.md) `Q-CNQWSUGO` · Partial
-
-  **Question** Does every KE Fano with discrete automorphisms fail strict entropy concavity under the stated background convention?
-
-  **Answer and scope** A smooth Fano is K-polystable if and only if some admissible smooth positive compatible background on it has specific entropy failing strict concavity. For finite automorphism group in the KE case, there are backgrounds arbitrarily close to KE with failure of ordinary concavity. For a prescribed background the optimizer criterion and product tests give partial answers.
-
-  - [Entropy concavity, K-polystability and the choice of background](../math/results/entropy-concavity-and-backgrounds/proofs/main.md) `R-ZXWOD1SB` — Existence of a suitable background does not settle the converse for a prescribed background.
-
 ## Theory
 
 - [**Valuations and filtrations**](../math/theory/valuations-and-filtrations.md) `T-25G0W81X`

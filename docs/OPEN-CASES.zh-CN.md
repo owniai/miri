@@ -45,14 +45,6 @@
 
   - [Flat area curvature converges to Weil–Petersson powers](../math/results/flat-area-comparison/proofs/main.md) `R-VHGAOMWN` — 未截断的比较要求面积有限。尖点处，受控截断给出强收敛。在满足所述增长条件和单侧曲率界的更大一类截断中，最优条件针对光滑测试下的弱收敛。固定阶时，等对数深度给出唯一极限，不同的深度比则可能改变边界流。体积按复定向计符号。
 
-- [**Strict concavity · Berman, after Corollary 1.5**](../math/public-questions/strict-entropy-concavity.md) `Q-CNQWSUGO` · 部分解答
-
-  **原题** 在给定的背景约定下，每个自同构群离散的 Kähler–Einstein Fano 簇的熵都不严格凹吗？
-
-  **解答与范围** 光滑 Fano 簇是 K-多稳定的，当且仅当存在某个符合条件的光滑正相容背景，使比熵不严格凹。在自同构群有限的 Kähler–Einstein 情形，可找到任意接近 Kähler–Einstein 度量的背景，使通常的凹性也不成立。对于预先给定的背景，最优解判据和乘积检验给出了部分解答。
-
-  - [Entropy concavity, K-polystability and the choice of background](../math/results/entropy-concavity-and-backgrounds/proofs/main.md) `R-ZXWOD1SB` — 某个合适背景的存在性并不能解决预先给定背景下的逆命题。
-
 ## 理论
 
 - [**Valuations and filtrations**](../math/theory/valuations-and-filtrations.md) `T-25G0W81X`

@@ -5,10 +5,10 @@
 | Collection | Topics | Results |
 |---|---:|---:|
 | [Theory](#theory) | 8 | 93 |
-| [Public questions](#public-questions) | 74 | 87 |
+| [Public questions](#public-questions) | 76 | 90 |
 | [Constructions and counterexamples](#constructions-and-counterexamples) | 2 | 8 |
 | [Applications](#applications) | 3 | 5 |
-| **Total** | **87** | **189** |
+| **Total** | **89** | **192** |
 
 ## Theory
 
@@ -179,6 +179,9 @@ MSC 2020 · Primary: `60F10` · Secondary: `82B21`, `32U15`
 
 #### General commutative ring theory `13A`
 
+- [**Attainment after henselization · Kim, Question 4.3**](math/public-questions/henselian-local-thresholds.md) `Q-5P7KHGN6` · Complete · Disproved\
+  MSC 2020 · Primary: `13A18` · Secondary: `13H15`, `14B05`
+  - [Nonattainment of the local threshold after henselization](math/results/nonattainment-of-the-local-threshold/README.md) `R-IBQBQISX` · [Proof](math/results/nonattainment-of-the-local-threshold/proofs/main.md) · [Proof route](math/results/nonattainment-of-the-local-threshold/PROOF-ORDER.md)
 - [**Closed cells · Liu–Xu, Conjecture 1.8(2′)**](math/public-questions/closed-cells-of-kollar-valuations.md) `Q-C70KXLDA` · Conditional · Affirmative\
   MSC 2020 · Primary: `13A18` · Secondary: `14B05`
   - [Subdivision by adjunction and invariant-field rank](math/results/subdivision-by-adjunction/README.md) `R-GPQ7OA2Q` · [Proof](math/results/subdivision-by-adjunction/proofs/main.md) · [Proof route](math/results/subdivision-by-adjunction/PROOF-ORDER.md)
@@ -269,6 +272,9 @@ MSC 2020 · Primary: `60F10` · Secondary: `82B21`, `32U15`
   MSC 2020 · Primary: `14J45` · Secondary: `32Q26`
   - [Ordinary Gushel–Mukai fourfolds](math/results/ordinary-gushel-mukai-fourfolds/README.md) `R-B1MF01HU` · Additional MSC: `14J35` · [Proof](math/results/ordinary-gushel-mukai-fourfolds/proofs/main.md) · [Proof route](math/results/ordinary-gushel-mukai-fourfolds/PROOF-ORDER.md)
   - [Branch criteria for special Gushel–Mukai fivefolds and sixfolds](math/results/special-gushel-mukai-varieties/README.md) `R-N1THKI5I` · [Proof](math/results/special-gushel-mukai-varieties/proofs/main.md) · [Proof route](math/results/special-gushel-mukai-varieties/PROOF-ORDER.md)
+- [**Special valuations of a complement · Xu–Zhuang, Problem 41**](math/public-questions/special-places-of-a-complement.md) `Q-PIY80O5J` · Complete · Descriptive\
+  MSC 2020 · Primary: `14J45` · Secondary: `13A18`, `14B05`, `14C20`
+  - [Special valuations of a complement and their common models](math/results/special-valuation-loci/README.md) `R-VSNQAT15` · [Proof](math/results/special-valuation-loci/proofs/main.md) · [Proof route](math/results/special-valuation-loci/PROOF-ORDER.md)
 
 #### Algebraic groups `14L`
 
@@ -492,9 +498,10 @@ MSC 2020 · Primary: `60F10` · Secondary: `82B21`, `32U15`
   MSC 2020 · Primary: `82B21` · Secondary: `60F10`, `32U15`
   - [Three open-interval assertions](math/results/negative-temperature-intervals/README.md) `R-QVFO2EEC` · [Proof](math/results/negative-temperature-intervals/proofs/main.md) · [Proof route](math/results/negative-temperature-intervals/PROOF-ORDER.md)
   - [Heat regularization at positive time](math/results/positive-time-heat-regularization/README.md) `R-KKAXVUQB` · [Proof](math/results/positive-time-heat-regularization/proofs/main.md) · [Proof route](math/results/positive-time-heat-regularization/PROOF-ORDER.md)
-- [**Strict concavity · Berman, after Corollary 1.5**](math/public-questions/strict-entropy-concavity.md) `Q-CNQWSUGO` · Partial · Affirmative\
+- [**Strict concavity · Berman, after Corollary 1.5**](math/public-questions/strict-entropy-concavity.md) `Q-CNQWSUGO` · Complete · Disproved\
   MSC 2020 · Primary: `82B05` · Secondary: `32Q20`, `32Q26`
   - [Entropy concavity, K-polystability and the choice of background](math/results/entropy-concavity-and-backgrounds/README.md) `R-ZXWOD1SB` · [Proof](math/results/entropy-concavity-and-backgrounds/proofs/main.md) · [Proof route](math/results/entropy-concavity-and-backgrounds/PROOF-ORDER.md)
+  - [Strict entropy concavity on a Kähler–Einstein quotient](math/results/strict-entropy-on-a-ke-quotient/README.md) `R-U9FUZHT0` · [Proof](math/results/strict-entropy-on-a-ke-quotient/proofs/main.md) · [Proof route](math/results/strict-entropy-on-a-ke-quotient/PROOF-ORDER.md)
 
 #### Time-dependent statistical mechanics `82C`
 

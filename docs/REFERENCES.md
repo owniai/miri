@@ -133,11 +133,6 @@ Select a reference title to view the cited edition, or a result or part title to
 
 - [Quasi-monomial valuations as Zhou valuations](../math/results/quasi-monomial-zhou-valuations/proofs/main.md) `R-WEE39D0U` · Question + Result + Comparison
 
-## [BCHM · arXiv:math/0610203v2](https://arxiv.org/abs/math/0610203v2)
-
-- [Finite lattice cones and common complements](../math/results/lattice-cones-and-complements/proofs/main.md) `R-46DRT9QM` · Result
-- [Special complements from an ideal perturbation](../math/results/ideal-perturbation-complements/proofs/main.md) `R-9Y996D6N` · Result
-
 ## [Berman · arXiv:1307.3634v2](https://arxiv.org/abs/1307.3634v2)
 
 **Original questions**
@@ -214,29 +209,10 @@ Select a reference title to view the cited edition, or a result or part title to
 
 - [Symmetry breaking on the projective line](../math/results/projective-line-symmetry-breaking/proofs/main.md) `R-FTOV709Z` · Question
 
-## [Berman · doi:10.4310/BPAM.260420235225](https://doi.org/10.4310/BPAM.260420235225)
-
-**Original questions**
-
-* [Centred shells at the Kähler–Einstein energy · Berman, Conjecture 1.8](../math/public-questions/centred-shells-at-ke-energy.md) `Q-93N56GU9`
-* [High energies in higher dimensions · Berman, after equation (8.5)](../math/public-questions/microcanonical-mean-field-equation.md) `Q-H85IXYRY`
-* [Initial data for Hamiltonian mean fields · Berman, Conjecture 7.2](../math/public-questions/hamiltonian-mean-field-initial-data.md) `Q-SACLK8VT`
-* [Microcanonical right shells · Berman, Conjecture 1.6](../math/public-questions/microcanonical-right-shells.md) `Q-03KND6W0`
-* [Strict concavity · Berman, after Corollary 1.5](../math/public-questions/strict-entropy-concavity.md) `Q-CNQWSUGO`
-
-**Cited by**
-
-- [A logarithmic entropy scale for elliptic mean fields](../math/results/elliptic-mean-field-entropy/proofs/main.md) `R-ISPA1XC1` · Question
-- [Centred right shells at the Kähler–Einstein energy](../math/results/centred-critical-shells/proofs/main.md) `R-PBR9MLKV` · Question
-- [Entropy concavity, K-polystability and the choice of background](../math/results/entropy-concavity-and-backgrounds/proofs/main.md) `R-ZXWOD1SB` · Question + Result
-- [Entropy maximizers for big line bundles](../math/results/big-bundle-entropy-maximizers/proofs/main.md) `R-79HLLV0D` · Question + Result
-- [Fixed energy windows and conditional empirical laws](../math/results/energy-shell-concentration/proofs/main.md) `R-XH73ZCRI` · Comparison
-- [Right shells on klt Fano varieties](../math/results/fano-right-shells/proofs/main.md) `R-TOZ6TBCJ` · Question + Result
-- [Shrinking shells on klt Fano varieties](../math/results/shrinking-fano-shells/proofs/main.md) `R-CIEJGL4J` · Question
-
 ## [Berman–Berndtsson · arXiv:1207.6128v1](https://arxiv.org/abs/1207.6128v1)
 
 - [Critical determinant laws on curves, klt pairs with symmetry and toric varieties](../math/results/critical-determinant-laws/proofs/main.md) `R-85JOMVK3` · Result
+- [Strict entropy concavity on a Kähler–Einstein quotient](../math/results/strict-entropy-on-a-ke-quotient/proofs/main.md) `R-U9FUZHT0` · Result
 
 ## [Berman–Boucksom · arXiv:0803.1950v3](https://arxiv.org/abs/0803.1950v3)
 
@@ -252,6 +228,7 @@ Select a reference title to view the cited edition, or a result or part title to
 - [Local thresholds and fixed marginals](../math/results/local-thresholds-and-marginals/proofs/main.md) `R-DRB95SD1` · Result
 - [Quantized energy bounds](../math/results/quantized-energy-bounds/proofs/main.md) `R-2264Q2TH` · Result
 - [Right shells on klt Fano varieties](../math/results/fano-right-shells/proofs/main.md) `R-TOZ6TBCJ` · Result
+- [Strict entropy concavity on a Kähler–Einstein quotient](../math/results/strict-entropy-on-a-ke-quotient/proofs/main.md) `R-U9FUZHT0` · Result + Method
 - [The energy graph for weighted determinant norms](../math/results/weighted-determinant-graph/proofs/main.md) `R-BEYNNCAQ` · Result
 - [Two thresholds and the energy graph for klt pairs](../math/results/klt-energy-graph-thresholds/proofs/main.md) `R-O70N2B10` · Result
 - [Uniform Gibbs and K-polystability with singularities](../math/results/uniform-gibbs-polystability/proofs/main.md) `R-EENHF3WK` · Result
@@ -260,6 +237,7 @@ Select a reference title to view the cited edition, or a result or part title to
 
 - [Entropy concavity, K-polystability and the choice of background](../math/results/entropy-concavity-and-backgrounds/proofs/main.md) `R-ZXWOD1SB` · Result
 - [Entropy maximizers for big line bundles](../math/results/big-bundle-entropy-maximizers/proofs/main.md) `R-79HLLV0D` · Result
+- [Strict entropy concavity on a Kähler–Einstein quotient](../math/results/strict-entropy-on-a-ke-quotient/proofs/main.md) `R-U9FUZHT0` · Result
 - [The energy graph for weighted determinant norms](../math/results/weighted-determinant-graph/proofs/main.md) `R-BEYNNCAQ` · Result
 - [The potential from independent samples](../math/results/potential-from-independent-samples/proofs/main.md) `R-QSBUE0WG` · Result
 - [Three finite-dimensional pressures](../math/results/finite-dimensional-pressures/proofs/main.md) `R-YTVZ6XHM` · Result
@@ -292,6 +270,12 @@ Select a reference title to view the cited edition, or a result or part title to
 
 - [Finite lattice cones and common complements](../math/results/lattice-cones-and-complements/proofs/main.md) `R-46DRT9QM` · Result
 - [Special complements from an ideal perturbation](../math/results/ideal-perturbation-complements/proofs/main.md) `R-9Y996D6N` · Result
+
+## [Birkar–Cascini–Hacon–McKernan · arXiv:math/0610203v2](https://arxiv.org/abs/math/0610203v2)
+
+- [Finite lattice cones and common complements](../math/results/lattice-cones-and-complements/proofs/main.md) `R-46DRT9QM` · Result
+- [Special complements from an ideal perturbation](../math/results/ideal-perturbation-complements/proofs/main.md) `R-9Y996D6N` · Result
+- [Special valuations of a complement and their common models](../math/results/special-valuation-loci/proofs/main.md) `R-VSNQAT15` · Result
 
 ## [Blum–Jonsson · arXiv:1706.04548v2](https://arxiv.org/abs/1706.04548v2)
 
@@ -430,6 +414,25 @@ Select a reference title to view the cited edition, or a result or part title to
 
 - [A volume asymptotic for hyperelliptic curves](../math/results/hyperelliptic-volume/proofs/main.md) `R-WML7DDYA` · Result
 
+## [C. Xu and Z. Zhuang · arXiv:2601.15576v2](https://arxiv.org/abs/2601.15576v2)
+
+**Original questions**
+
+* [Common models and convexity · Xu–Zhuang, Problem 43(2)](../math/public-questions/convexity-of-the-computing-locus.md) `Q-YX8OK6KN`
+* [Gibbs thresholds and K-stability · Xu–Zhuang, Conjecture 15](../math/public-questions/gibbs-thresholds.md) `Q-P25SDCQ0`
+* [Gushel–Mukai Fano varieties · Xu–Zhuang, Problem 11](../math/public-questions/gushel-mukai-fano-varieties.md) `Q-3H5Q4TPV`
+* [Special valuations of a complement · Xu–Zhuang, Problem 41](../math/public-questions/special-places-of-a-complement.md) `Q-PIY80O5J`
+
+**Cited by**
+
+- [Branch criteria for special Gushel–Mukai fivefolds and sixfolds](../math/results/special-gushel-mukai-varieties/proofs/main.md) `R-N1THKI5I` · Question
+- [Contractible upper sections and domination of barycenters](../math/results/computing-locus-topology/proofs/main.md) `R-85S4E2BL` · Question
+- [Finite lattice cones and common complements](../math/results/lattice-cones-and-complements/proofs/main.md) `R-46DRT9QM` · Question
+- [Ordinary Gushel–Mukai fourfolds](../math/results/ordinary-gushel-mukai-fourfolds/proofs/main.md) `R-B1MF01HU` · Question
+- [Special valuations of a complement and their common models](../math/results/special-valuation-loci/proofs/main.md) `R-VSNQAT15` · Question
+- [The global Gibbs limit](../math/results/global-gibbs-limit/proofs/main.md) `R-9K5IEK0W` · Question
+- [Two formulations of Xu–Zhuang Problem 44](../math/results/xu-zhuang-problem-44/proofs/main.md) `R-D0G9UELL` · Question
+
 ## [C. Xu · arXiv:1907.01114v2](https://arxiv.org/abs/1907.01114v2)
 
 - [Canonical volumes, absolute discrepancies and local realization](../math/results/analytic-discrepancy-and-realization/proofs/main.md) `R-MY18RSDC` · Result
@@ -508,14 +511,18 @@ Select a reference title to view the cited edition, or a result or part title to
 - [Testing area curvature by incidence classes](../math/results/flat-area-comparison/supporting-results/I-3F/proofs/main.md) `R-VHGAOMWN.3F` · Result
 - [The inverse pairing and signature at arbitrary cone angles](../math/results/orientation-and-resonance/proofs/main.md) `R-VE5JGQZ4` · Method
 
-## [Cutkosky · arXiv:1301.5613v2](https://arxiv.org/abs/1301.5613v2)
+## [D. Kim · arXiv:2608.23019v1](https://arxiv.org/abs/2608.23019v1)
 
-- [Arc-space formula and equality](../math/results/arc-space-local-volume/proofs/main.md) `R-Q04XX18K` · Result
-- [Convexity at fixed maximal-ideal order](../math/results/fixed-order-convexity/proofs/main.md) `R-ZKPVUWHG` · Result
-- [Equality by general sections](../math/results/general-section-equality/proofs/main.md) `R-VLAQTJVO` · Result
-- [Finite generation for local minimizers on log Fano cones](../math/results/local-minimizer-algebras/proofs/main.md) `R-AUGXOG9N` · Result
-- [Linearity of the local S-invariant](../math/results/local-s-linearity/proofs/main.md) `R-JL1DNI6J` · Result
-- [The local formal Monge–Ampère equation](../math/results/formal-monge-ampere-equation/proofs/main.md) `R-ZZ4K7UBE` · Result
+**Original questions**
+
+* [Attainment after henselization · Kim, Question 4.3](../math/public-questions/henselian-local-thresholds.md) `Q-5P7KHGN6`
+* [Weighted minimizers on log Fano cones · Kim, Question 4.4](../math/public-questions/weighted-minimizers-on-fano-cones.md) `Q-WO682CBF`
+
+**Cited by**
+
+- [Finite generation for local minimizers on log Fano cones](../math/results/local-minimizer-algebras/proofs/main.md) `R-AUGXOG9N` · Question + Result + Comparison
+- [Finite generation from strict comparison on a cone](../math/results/cone-comparison-criterion/proofs/main.md) `R-48PNBIFW` · Result + Method
+- [Nonattainment of the local threshold after henselization](../math/results/nonattainment-of-the-local-threshold/proofs/main.md) `R-IBQBQISX` · Question
 
 ## [Dai–Liu–Ma · arXiv:math/0404494v2](https://arxiv.org/abs/math/0404494v2)
 
@@ -537,6 +544,7 @@ Select a reference title to view the cited edition, or a result or part title to
 ## [de Fernex–Kollár–Xu · arXiv:1212.1675v3](https://arxiv.org/abs/1212.1675v3)
 
 - [Relative collapse of discrepancy sublevels](../math/results/discrepancy-sublevel-collapse/proofs/main.md) `R-4JWSHFMK` · Result
+- [Special valuations of a complement and their common models](../math/results/special-valuation-loci/proofs/main.md) `R-VSNQAT15` · Result
 
 ## [de Fernex–Mustaţă · arXiv:1506.06424v1](https://arxiv.org/abs/1506.06424v1)
 
@@ -628,6 +636,10 @@ Select a reference title to view the cited edition, or a result or part title to
 
 - [Flat area curvature converges to Weil–Petersson powers](../math/results/flat-area-comparison/proofs/main.md) `R-VHGAOMWN` · Result
 
+## [Fujino · arXiv:1202.4200v2](https://arxiv.org/abs/1202.4200v2)
+
+- [Special valuations of a complement and their common models](../math/results/special-valuation-loci/proofs/main.md) `R-VSNQAT15` · Result
+
 ## [Fujita · arXiv:1709.08213v1](https://arxiv.org/abs/1709.08213v1)
 
 - [An eventually integrable Fano manifold without a KE metric](../math/results/gibbs-integrability-without-ke/proofs/main.md) `R-I1RCMAWP` · Result
@@ -693,6 +705,7 @@ Select a reference title to view the cited edition, or a result or part title to
 ## [Gui–Moradifam · arXiv:1605.06481v3](https://arxiv.org/abs/1605.06481v3)
 
 - [Rotational symmetry and the logistic profile](../math/results/rotational-logistic-profile/proofs/main.md) `R-T0TP8NUB` · Result
+- [Strict entropy concavity on a Kähler–Einstein quotient](../math/results/strict-entropy-on-a-ke-quotient/proofs/main.md) `R-U9FUZHT0` · Result
 
 ## [Gurvits · arXiv:0711.3496v2](https://arxiv.org/abs/0711.3496v2)
 
@@ -712,6 +725,7 @@ Select a reference title to view the cited edition, or a result or part title to
 
 - [Finite generation for local minimizers on log Fano cones](../math/results/local-minimizer-algebras/proofs/main.md) `R-AUGXOG9N` · Comparison
 - [Finite lattice cones and common complements](../math/results/lattice-cones-and-complements/proofs/main.md) `R-46DRT9QM` · Comparison
+- [Special valuations of a complement and their common models](../math/results/special-valuation-loci/proofs/main.md) `R-VSNQAT15` · Method
 
 ## [Hassett · arXiv:math/0205009v1](https://arxiv.org/abs/math/0205009v1)
 
@@ -836,34 +850,19 @@ Select a reference title to view the cited edition, or a result or part title to
 
 - [The equality case of the Demailly–Pham bound](../math/results/demailly-pham-equality/proofs/main.md) `R-ZJ33MP4N` · Result
 
-## [Jonsson–Mustață · arXiv:1011.3699v3](https://arxiv.org/abs/1011.3699v3)
-
-**Original questions**
-
-* [Valuations computing jumping numbers · Jonsson–Mustaţă, Conjecture 7.4](../math/public-questions/valuations-computing-jumping-numbers.md) `Q-A2T1SSE0`
-
-**Cited by**
-
-- [A common ideal and a common model after completion](../math/results/formal-common-models/proofs/main.md) `R-3M5G1LFF` · Result
-- [A finite certificate for failed extension](../math/results/failed-extension-certificate/proofs/main.md) `R-7G0GLGWL` · Result
-- [Canonical volumes, absolute discrepancies and local realization](../math/results/analytic-discrepancy-and-realization/proofs/main.md) `R-MY18RSDC` · Result
-- [Contractible upper sections and domination of barycenters](../math/results/computing-locus-topology/proofs/main.md) `R-85S4E2BL` · Result
-- [Discrepancy descent in a coordinate tower](../math/results/coordinate-discrepancy-descent/proofs/main.md) `R-Z8KSNS3C` · Result
-- [Equality by general sections](../math/results/general-section-equality/proofs/main.md) `R-VLAQTJVO` · Result
-- [Finite lattice cones and common complements](../math/results/lattice-cones-and-complements/proofs/main.md) `R-46DRT9QM` · Result
-- [Logarithmic discrepancy under finite extensions](../math/results/finite-extension-discrepancy/proofs/main.md) `R-5EWYXAQK` · Result
-- [Optimal valuations and finite lists](../math/results/optimal-valuations/proofs/main.md) `R-N7AEA5S7` · Result
-- [Quasi-monomial valuations as Zhou valuations](../math/results/quasi-monomial-zhou-valuations/proofs/main.md) `R-WEE39D0U` · Result
-- [Quasi-monomiality of all computing valuations](../math/results/quasi-monomial-computing-valuations/proofs/main.md) `R-7M35YB50` · Question + Result + Comparison
-- [Reductions and counterexamples for higher jumps](../math/results/higher-jump-counterexamples/proofs/main.md) `R-ZA6CJW9U` · Question + Result
-- [The equality case of the Demailly–Pham bound](../math/results/demailly-pham-equality/proofs/main.md) `R-ZJ33MP4N` · Result
-- [The local formal Monge–Ampère equation](../math/results/formal-monge-ampere-equation/proofs/main.md) `R-ZZ4K7UBE` · Result
-- [Transfer to real boundary coefficients](../math/results/real-boundary-transfer/proofs/main.md) `R-I570DK26` · Result
-- [Two formulations of Xu–Zhuang Problem 44](../math/results/xu-zhuang-problem-44/proofs/main.md) `R-D0G9UELL` · Result
-
 ## [Kapovitch · arXiv:1705.04767v3](https://arxiv.org/abs/1705.04767v3)
 
 - [Component limits of hyperbolic cone metrics and algebraic compactifications](../math/results/component-limits/proofs/main.md) `R-5MII9MRJ` · Comparison
+
+## [Kaveh–Khovanskii counting theorem as stated in S. D. Cutkosky · arXiv:1301.5613v2](https://arxiv.org/abs/1301.5613v2)
+
+- [Arc-space formula and equality](../math/results/arc-space-local-volume/proofs/main.md) `R-Q04XX18K` · Result
+- [Convexity at fixed maximal-ideal order](../math/results/fixed-order-convexity/proofs/main.md) `R-ZKPVUWHG` · Result
+- [Equality by general sections](../math/results/general-section-equality/proofs/main.md) `R-VLAQTJVO` · Result
+- [Finite generation for local minimizers on log Fano cones](../math/results/local-minimizer-algebras/proofs/main.md) `R-AUGXOG9N` · Result
+- [Linearity of the local S-invariant](../math/results/local-s-linearity/proofs/main.md) `R-JL1DNI6J` · Result
+- [Nonattainment of the local threshold after henselization](../math/results/nonattainment-of-the-local-threshold/proofs/main.md) `R-IBQBQISX` · Result
+- [The local formal Monge–Ampère equation](../math/results/formal-monge-ampere-equation/proofs/main.md) `R-ZZ4K7UBE` · Result
 
 ## [Kawakita · arXiv:math/0511254v2](https://arxiv.org/abs/math/0511254v2)
 
@@ -879,17 +878,6 @@ Select a reference title to view the cited edition, or a result or part title to
 - [Stability on prescribed finite intervals](../math/results/finite-interval-gibbs-stability/proofs/main.md) `R-T9FH39MA` · Result
 - [Uniform fibre integrals from klt limits](../math/results/uniform-klt-fibre-integrals/proofs/main.md) `R-GVFGINUQ` · Result
 - [Weighted tensor-product basis divisors](../math/results/tensor-product-basis-divisors/proofs/main.md) `R-D99ADVYX` · Result
-
-## [Kim · arXiv:2608.23019v1](https://arxiv.org/abs/2608.23019v1)
-
-**Original questions**
-
-* [Weighted minimizers on log Fano cones · Kim, Question 4.4](../math/public-questions/weighted-minimizers-on-fano-cones.md) `Q-WO682CBF`
-
-**Cited by**
-
-- [Finite generation for local minimizers on log Fano cones](../math/results/local-minimizer-algebras/proofs/main.md) `R-AUGXOG9N` · Question + Result + Comparison
-- [Finite generation from strict comparison on a cone](../math/results/cone-comparison-criterion/proofs/main.md) `R-48PNBIFW` · Result + Method
 
 ## [Kim–Kollár · arXiv:2312.16140v3](https://arxiv.org/abs/2312.16140v3)
 
@@ -985,6 +973,7 @@ Select a reference title to view the cited edition, or a result or part title to
 - [Localization with marked labels](../math/results/marked-label-localization/proofs/main.md) `R-OHBCVKSQ` · Result
 - [Optimal valuations and finite lists](../math/results/optimal-valuations/proofs/main.md) `R-N7AEA5S7` · Result
 - [Ordinary Gushel–Mukai fourfolds](../math/results/ordinary-gushel-mukai-fourfolds/proofs/main.md) `R-B1MF01HU` · Result
+- [Strict entropy concavity on a Kähler–Einstein quotient](../math/results/strict-entropy-on-a-ke-quotient/proofs/main.md) `R-U9FUZHT0` · Result
 - [Tangential domination and finite quotients](../math/results/tangential-domination/proofs/main.md) `R-AYS9WCR4` · Comparison
 - [The smooth-base polystability criterion](../math/results/smooth-base-polystability/proofs/main.md) `R-ELLL7FUU` · Result
 - [The smooth-base polystability criterion](../math/results/smooth-base-polystability/proofs/main.md) `R-ELLL7FUU` · Result
@@ -1007,6 +996,32 @@ Select a reference title to view the cited edition, or a result or part title to
 - [Canonical volumes, absolute discrepancies and local realization](../math/results/analytic-discrepancy-and-realization/proofs/main.md) `R-MY18RSDC` · Result
 - [Du Bois centres and analytic unions](../math/results/du-bois-centres/proofs/main.md) `R-R75KOBX6` · Result
 - [Relative collapse of discrepancy sublevels](../math/results/discrepancy-sublevel-collapse/proofs/main.md) `R-4JWSHFMK` · Result
+
+## [M. Jonsson and M. Mustață · arXiv:1011.3699v3](https://arxiv.org/abs/1011.3699v3)
+
+**Original questions**
+
+* [Valuations computing jumping numbers · Jonsson–Mustaţă, Conjecture 7.4](../math/public-questions/valuations-computing-jumping-numbers.md) `Q-A2T1SSE0`
+
+**Cited by**
+
+- [A common ideal and a common model after completion](../math/results/formal-common-models/proofs/main.md) `R-3M5G1LFF` · Result
+- [A finite certificate for failed extension](../math/results/failed-extension-certificate/proofs/main.md) `R-7G0GLGWL` · Result
+- [Canonical volumes, absolute discrepancies and local realization](../math/results/analytic-discrepancy-and-realization/proofs/main.md) `R-MY18RSDC` · Result
+- [Contractible upper sections and domination of barycenters](../math/results/computing-locus-topology/proofs/main.md) `R-85S4E2BL` · Result
+- [Discrepancy descent in a coordinate tower](../math/results/coordinate-discrepancy-descent/proofs/main.md) `R-Z8KSNS3C` · Result
+- [Equality by general sections](../math/results/general-section-equality/proofs/main.md) `R-VLAQTJVO` · Result
+- [Finite lattice cones and common complements](../math/results/lattice-cones-and-complements/proofs/main.md) `R-46DRT9QM` · Result
+- [Logarithmic discrepancy under finite extensions](../math/results/finite-extension-discrepancy/proofs/main.md) `R-5EWYXAQK` · Result
+- [Optimal valuations and finite lists](../math/results/optimal-valuations/proofs/main.md) `R-N7AEA5S7` · Result
+- [Quasi-monomial valuations as Zhou valuations](../math/results/quasi-monomial-zhou-valuations/proofs/main.md) `R-WEE39D0U` · Result
+- [Quasi-monomiality of all computing valuations](../math/results/quasi-monomial-computing-valuations/proofs/main.md) `R-7M35YB50` · Question + Result + Comparison
+- [Reductions and counterexamples for higher jumps](../math/results/higher-jump-counterexamples/proofs/main.md) `R-ZA6CJW9U` · Question + Result
+- [Special valuations of a complement and their common models](../math/results/special-valuation-loci/proofs/main.md) `R-VSNQAT15` · Result
+- [The equality case of the Demailly–Pham bound](../math/results/demailly-pham-equality/proofs/main.md) `R-ZJ33MP4N` · Result
+- [The local formal Monge–Ampère equation](../math/results/formal-monge-ampere-equation/proofs/main.md) `R-ZZ4K7UBE` · Result
+- [Transfer to real boundary coefficients](../math/results/real-boundary-transfer/proofs/main.md) `R-I570DK26` · Result
+- [Two formulations of Xu–Zhuang Problem 44](../math/results/xu-zhuang-problem-44/proofs/main.md) `R-D0G9UELL` · Result
 
 ## [Maxim and Schürmann · arXiv:2105.13069v2](https://arxiv.org/abs/2105.13069v2)
 
@@ -1078,6 +1093,27 @@ Select a reference title to view the cited edition, or a result or part title to
 ## [Pham Hoang Hiep · arXiv:2612.27092v1](https://arxiv.org/abs/2612.27092v1)
 
 - [The equality case of the Demailly–Pham bound](../math/results/demailly-pham-equality/proofs/main.md) `R-ZJ33MP4N` · Result
+
+## [R. J. Berman · doi:10.4310/BPAM.260420235225](https://doi.org/10.4310/BPAM.260420235225)
+
+**Original questions**
+
+* [Centred shells at the Kähler–Einstein energy · Berman, Conjecture 1.8](../math/public-questions/centred-shells-at-ke-energy.md) `Q-93N56GU9`
+* [High energies in higher dimensions · Berman, after equation (8.5)](../math/public-questions/microcanonical-mean-field-equation.md) `Q-H85IXYRY`
+* [Initial data for Hamiltonian mean fields · Berman, Conjecture 7.2](../math/public-questions/hamiltonian-mean-field-initial-data.md) `Q-SACLK8VT`
+* [Microcanonical right shells · Berman, Conjecture 1.6](../math/public-questions/microcanonical-right-shells.md) `Q-03KND6W0`
+* [Strict concavity · Berman, after Corollary 1.5](../math/public-questions/strict-entropy-concavity.md) `Q-CNQWSUGO`
+
+**Cited by**
+
+- [A logarithmic entropy scale for elliptic mean fields](../math/results/elliptic-mean-field-entropy/proofs/main.md) `R-ISPA1XC1` · Question
+- [Centred right shells at the Kähler–Einstein energy](../math/results/centred-critical-shells/proofs/main.md) `R-PBR9MLKV` · Question
+- [Entropy concavity, K-polystability and the choice of background](../math/results/entropy-concavity-and-backgrounds/proofs/main.md) `R-ZXWOD1SB` · Question + Result
+- [Entropy maximizers for big line bundles](../math/results/big-bundle-entropy-maximizers/proofs/main.md) `R-79HLLV0D` · Question + Result
+- [Fixed energy windows and conditional empirical laws](../math/results/energy-shell-concentration/proofs/main.md) `R-XH73ZCRI` · Comparison
+- [Right shells on klt Fano varieties](../math/results/fano-right-shells/proofs/main.md) `R-TOZ6TBCJ` · Question + Result
+- [Shrinking shells on klt Fano varieties](../math/results/shrinking-fano-shells/proofs/main.md) `R-CIEJGL4J` · Question
+- [Strict entropy concavity on a Kähler–Einstein quotient](../math/results/strict-entropy-on-a-ke-quotient/proofs/main.md) `R-U9FUZHT0` · Question + Result
 
 ## [Rashkovskii · arXiv:0903.0849v2](https://arxiv.org/abs/0903.0849v2)
 
@@ -1207,6 +1243,7 @@ Select a reference title to view the cited edition, or a result or part title to
 ## [Temkin · arXiv:0912.2570v3](https://arxiv.org/abs/0912.2570v3)
 
 - [A finite differential-equation formula for projective partition functions](../math/results/projective-partition-equation/proofs/main.md) `R-K0C7P7RH` · Result
+- [Special valuations of a complement and their common models](../math/results/special-valuation-loci/proofs/main.md) `R-VSNQAT15` · Result
 
 ## [The Stacks Project · stacks.math.columbia.edu/tag/07QZ](https://stacks.math.columbia.edu/tag/07QZ)
 
@@ -1240,25 +1277,9 @@ Select a reference title to view the cited edition, or a result or part title to
 - [Common finite tests and subdivision of a Kollár simplex](../math/results/kollar-simplex-subdivision/proofs/main.md) `R-O15SD0XT` · Result
 - [Finite lattice cones and common complements](../math/results/lattice-cones-and-complements/proofs/main.md) `R-46DRT9QM` · Method
 - [Special complements from an ideal perturbation](../math/results/ideal-perturbation-complements/proofs/main.md) `R-9Y996D6N` · Result + Method
+- [Special valuations of a complement and their common models](../math/results/special-valuation-loci/proofs/main.md) `R-VSNQAT15` · Method
 - [Tangential domination and finite quotients](../math/results/tangential-domination/proofs/main.md) `R-AYS9WCR4` · Result
 - [Two formulations of Xu–Zhuang Problem 44](../math/results/xu-zhuang-problem-44/proofs/main.md) `R-D0G9UELL` · Result
-
-## [Xu–Zhuang · arXiv:2601.15576v2](https://arxiv.org/abs/2601.15576v2)
-
-**Original questions**
-
-* [Common models and convexity · Xu–Zhuang, Problem 43(2)](../math/public-questions/convexity-of-the-computing-locus.md) `Q-YX8OK6KN`
-* [Gibbs thresholds and K-stability · Xu–Zhuang, Conjecture 15](../math/public-questions/gibbs-thresholds.md) `Q-P25SDCQ0`
-* [Gushel–Mukai Fano varieties · Xu–Zhuang, Problem 11](../math/public-questions/gushel-mukai-fano-varieties.md) `Q-3H5Q4TPV`
-
-**Cited by**
-
-- [Branch criteria for special Gushel–Mukai fivefolds and sixfolds](../math/results/special-gushel-mukai-varieties/proofs/main.md) `R-N1THKI5I` · Question
-- [Contractible upper sections and domination of barycenters](../math/results/computing-locus-topology/proofs/main.md) `R-85S4E2BL` · Question
-- [Finite lattice cones and common complements](../math/results/lattice-cones-and-complements/proofs/main.md) `R-46DRT9QM` · Question
-- [Ordinary Gushel–Mukai fourfolds](../math/results/ordinary-gushel-mukai-fourfolds/proofs/main.md) `R-B1MF01HU` · Question
-- [The global Gibbs limit](../math/results/global-gibbs-limit/proofs/main.md) `R-9K5IEK0W` · Question
-- [Two formulations of Xu–Zhuang Problem 44](../math/results/xu-zhuang-problem-44/proofs/main.md) `R-D0G9UELL` · Question
 
 ## [Y. Liu · arXiv:2609.22737v1](https://arxiv.org/abs/2609.22737v1)
 

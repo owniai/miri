@@ -5,10 +5,10 @@
 | 类别 | 专题数 | 成果数 |
 |---|---:|---:|
 | [理论](#理论) | 8 | 93 |
-| [公开问题](#公开问题) | 74 | 87 |
+| [公开问题](#公开问题) | 76 | 90 |
 | [构造与反例](#构造与反例) | 2 | 8 |
 | [应用](#应用) | 3 | 5 |
-| **合计** | **87** | **189** |
+| **合计** | **89** | **192** |
 
 ## 理论
 
@@ -179,6 +179,9 @@ MSC 2020 · 主分类: `60F10` · 次分类: `82B21`, `32U15`
 
 #### 一般交换环论 `13A`
 
+- [**Attainment after henselization · Kim, Question 4.3**](math/public-questions/henselian-local-thresholds.md) `Q-5P7KHGN6` · 完整解答 · 已否证\
+  MSC 2020 · 主分类: `13A18` · 次分类: `13H15`, `14B05`
+  - [Nonattainment of the local threshold after henselization](math/results/nonattainment-of-the-local-threshold/README.md) `R-IBQBQISX` · [证明](math/results/nonattainment-of-the-local-threshold/proofs/main.md) · [证明路线](math/results/nonattainment-of-the-local-threshold/PROOF-ORDER.md)
 - [**Closed cells · Liu–Xu, Conjecture 1.8(2′)**](math/public-questions/closed-cells-of-kollar-valuations.md) `Q-C70KXLDA` · 条件性解答 · 肯定\
   MSC 2020 · 主分类: `13A18` · 次分类: `14B05`
   - [Subdivision by adjunction and invariant-field rank](math/results/subdivision-by-adjunction/README.md) `R-GPQ7OA2Q` · [证明](math/results/subdivision-by-adjunction/proofs/main.md) · [证明路线](math/results/subdivision-by-adjunction/PROOF-ORDER.md)
@@ -269,6 +272,9 @@ MSC 2020 · 主分类: `60F10` · 次分类: `82B21`, `32U15`
   MSC 2020 · 主分类: `14J45` · 次分类: `32Q26`
   - [Ordinary Gushel–Mukai fourfolds](math/results/ordinary-gushel-mukai-fourfolds/README.md) `R-B1MF01HU` · 补充分类: `14J35` · [证明](math/results/ordinary-gushel-mukai-fourfolds/proofs/main.md) · [证明路线](math/results/ordinary-gushel-mukai-fourfolds/PROOF-ORDER.md)
   - [Branch criteria for special Gushel–Mukai fivefolds and sixfolds](math/results/special-gushel-mukai-varieties/README.md) `R-N1THKI5I` · [证明](math/results/special-gushel-mukai-varieties/proofs/main.md) · [证明路线](math/results/special-gushel-mukai-varieties/PROOF-ORDER.md)
+- [**Special valuations of a complement · Xu–Zhuang, Problem 41**](math/public-questions/special-places-of-a-complement.md) `Q-PIY80O5J` · 完整解答 · 描述性解答\
+  MSC 2020 · 主分类: `14J45` · 次分类: `13A18`, `14B05`, `14C20`
+  - [Special valuations of a complement and their common models](math/results/special-valuation-loci/README.md) `R-VSNQAT15` · [证明](math/results/special-valuation-loci/proofs/main.md) · [证明路线](math/results/special-valuation-loci/PROOF-ORDER.md)
 
 #### 代数群 `14L`
 
@@ -492,9 +498,10 @@ MSC 2020 · 主分类: `60F10` · 次分类: `82B21`, `32U15`
   MSC 2020 · 主分类: `82B21` · 次分类: `60F10`, `32U15`
   - [Three open-interval assertions](math/results/negative-temperature-intervals/README.md) `R-QVFO2EEC` · [证明](math/results/negative-temperature-intervals/proofs/main.md) · [证明路线](math/results/negative-temperature-intervals/PROOF-ORDER.md)
   - [Heat regularization at positive time](math/results/positive-time-heat-regularization/README.md) `R-KKAXVUQB` · [证明](math/results/positive-time-heat-regularization/proofs/main.md) · [证明路线](math/results/positive-time-heat-regularization/PROOF-ORDER.md)
-- [**Strict concavity · Berman, after Corollary 1.5**](math/public-questions/strict-entropy-concavity.md) `Q-CNQWSUGO` · 部分解答 · 肯定\
+- [**Strict concavity · Berman, after Corollary 1.5**](math/public-questions/strict-entropy-concavity.md) `Q-CNQWSUGO` · 完整解答 · 已否证\
   MSC 2020 · 主分类: `82B05` · 次分类: `32Q20`, `32Q26`
   - [Entropy concavity, K-polystability and the choice of background](math/results/entropy-concavity-and-backgrounds/README.md) `R-ZXWOD1SB` · [证明](math/results/entropy-concavity-and-backgrounds/proofs/main.md) · [证明路线](math/results/entropy-concavity-and-backgrounds/PROOF-ORDER.md)
+  - [Strict entropy concavity on a Kähler–Einstein quotient](math/results/strict-entropy-on-a-ke-quotient/README.md) `R-U9FUZHT0` · [证明](math/results/strict-entropy-on-a-ke-quotient/proofs/main.md) · [证明路线](math/results/strict-entropy-on-a-ke-quotient/PROOF-ORDER.md)
 
 #### 含时统计力学 `82C`
 

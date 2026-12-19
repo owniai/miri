@@ -1,0 +1,14 @@
+{
+  "id": "R-VSNQAT15",
+  "module": "Q-PIY80O5J",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-85S4E2BL",
+          "use": "Apply the interval-separation argument to connected lower cuts on the relative section cone to obtain simultaneous domination of finite barycenters, without assuming the ideal is primary."
+        }
+      ]
+    }
+  }
+}
