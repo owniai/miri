@@ -5,6 +5,11 @@ from model import require
 # Short display labels for the branches in use. Verify additions against
 # https://msc2020.org/MSC_2020.pdf (Mathematical Reviews and zbMATH).
 LABELS = {
+    '14C17': 'Intersection theory and characteristic classes',
+    '14H': 'Curves in algebraic geometry',
+    '14H10': 'Families and moduli of algebraic curves',
+    '32G': 'Deformations of analytic structures',
+    '32G15': 'Moduli of Riemann surfaces and Teichmüller theory',
     '05': 'Combinatorics', '05D': 'Extremal combinatorics',
     '05D15': 'Transversals and matchings',
     '11': 'Number theory', '11G': 'Arithmetic algebraic geometry', '11G50': 'Heights',

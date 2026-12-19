@@ -4,11 +4,11 @@
 
 | Collection | Topics | Results |
 |---|---:|---:|
-| [Theory](#theory) | 6 | 89 |
-| [Public questions](#public-questions) | 68 | 80 |
+| [Theory](#theory) | 8 | 93 |
+| [Public questions](#public-questions) | 74 | 87 |
 | [Constructions and counterexamples](#constructions-and-counterexamples) | 2 | 8 |
 | [Applications](#applications) | 3 | 5 |
-| **Total** | **79** | **181** |
+| **Total** | **87** | **189** |
 
 ## Theory
 
@@ -72,7 +72,25 @@ MSC 2020 · Primary: `14C20`
 
 - [Uniform comparison of section counts and volumes](math/results/uniform-section-volume-comparison/README.md) `R-VJAMNZPA` · [Proof](math/results/uniform-section-volume-comparison/proofs/main.md) · [Proof route](math/results/uniform-section-volume-comparison/PROOF-ORDER.md)
 
+#### Curves in algebraic geometry `14H`
+
+##### [Stable graphs and angle walls](math/theory/stable-graph-volumes.md) `T-HH6IWLFU`
+
+MSC 2020 · Primary: `14H10` · Secondary: `14C17`, `32G15`
+
+- [A rational wall rule for graph capacities](math/results/capacity-splines/README.md) `R-VBJOZC9Q` · Additional MSC: `52B20` · [Proof](math/results/capacity-splines/proofs/main.md) · [Proof route](math/results/capacity-splines/PROOF-ORDER.md)
+- [Stable graph classes and wall crossing in every genus](math/results/stable-graph-classes/README.md) `R-RCRJEBTC` · [Proof](math/results/stable-graph-classes/proofs/main.md) · [Proof route](math/results/stable-graph-classes/PROOF-ORDER.md)
+
 ### Several complex variables and analytic spaces `32`
+
+#### Deformations of analytic structures `32G`
+
+##### [Weil–Petersson currents on cone surfaces](math/theory/cone-surface-currents.md) `T-KZVZAFY2`
+
+MSC 2020 · Primary: `32G15` · Secondary: `14H10`, `32U40`
+
+- [Flat area curvature converges to Weil–Petersson powers](math/results/flat-area-comparison/README.md) `R-VHGAOMWN` · Additional MSC: `14C17` · [Proof](math/results/flat-area-comparison/proofs/main.md) · [Proof route](math/results/flat-area-comparison/PROOF-ORDER.md)
+- [The inverse pairing and signature at arbitrary cone angles](math/results/orientation-and-resonance/README.md) `R-VE5JGQZ4` · [Proof](math/results/orientation-and-resonance/proofs/main.md) · [Proof route](math/results/orientation-and-resonance/PROOF-ORDER.md)
 
 #### Pluripotential theory `32U`
 
@@ -231,6 +249,13 @@ MSC 2020 · Primary: `60F10` · Secondary: `82B21`, `32U15`
   MSC 2020 · Primary: `14G40` · Secondary: `11G50`
   - [Arithmetic partition functions and height](math/results/arithmetic-partition-height/README.md) `R-PMWR6QPL` · [Proof](math/results/arithmetic-partition-height/proofs/main.md) · [Proof route](math/results/arithmetic-partition-height/PROOF-ORDER.md)
 
+#### Curves in algebraic geometry `14H`
+
+- [**Tautological class limits · Sauvaget, Claim 1.3**](math/public-questions/sauvaget-class-limit.md) `Q-YRJTCJTU` · Complete · Disproved\
+  MSC 2020 · Primary: `14H10` · Secondary: `14C17`, `32G15`
+  - [Ceiling orders and uniform convergence of incidence classes](math/results/ceiling-orders/README.md) `R-GWD7ICJ4` · [Proof](math/results/ceiling-orders/proofs/main.md) · [Proof route](math/results/ceiling-orders/PROOF-ORDER.md)
+  - [Stable graph classes and wall crossing in every genus](math/results/stable-graph-classes/README.md) `R-RCRJEBTC` · [Proof](math/results/stable-graph-classes/proofs/main.md) · [Proof route](math/results/stable-graph-classes/PROOF-ORDER.md)
+
 #### Surfaces and higher-dimensional varieties `14J`
 
 - [**Asymptotic expansions of quantized stability thresholds · Jin–Rubinstein, Problem 1.2**](math/public-questions/periods-of-quantized-thresholds.md) `Q-ZIBSGFCM` · Strengthened · Disproved\
@@ -266,6 +291,30 @@ MSC 2020 · Primary: `60F10` · Secondary: `82B21`, `32U15`
   - [Real zeros on projective three-space](math/results/real-zeros-on-projective-three-space/README.md) `R-WMUT3DMG` · [Proof](math/results/real-zeros-on-projective-three-space/proofs/main.md) · [Proof route](math/results/real-zeros-on-projective-three-space/PROOF-ORDER.md)
 
 ### Several complex variables and analytic spaces `32`
+
+#### Deformations of analytic structures `32G`
+
+- [**Computing the volume for general cone angles · Sauvaget**](math/public-questions/general-angle-volumes.md) `Q-DOZ4B1S9` · Complete · Descriptive\
+  MSC 2020 · Primary: `32G15` · Secondary: `14H10`, `14C17`
+  - [The inverse pairing and signature at arbitrary cone angles](math/results/orientation-and-resonance/README.md) `R-VE5JGQZ4` · [Proof](math/results/orientation-and-resonance/proofs/main.md) · [Proof route](math/results/orientation-and-resonance/PROOF-ORDER.md)
+  - [Stable graph classes and wall crossing in every genus](math/results/stable-graph-classes/README.md) `R-RCRJEBTC` · [Proof](math/results/stable-graph-classes/proofs/main.md) · [Proof route](math/results/stable-graph-classes/PROOF-ORDER.md)
+- [**Convergence of flat area currents · Sauvaget, Conjecture 1.2**](math/public-questions/sauvaget-current-comparison.md) `Q-MGDWMQ69` · Partial · Affirmative\
+  MSC 2020 · Primary: `32G15` · Secondary: `32U40`, `14H10`
+  - [Flat area curvature converges to Weil–Petersson powers](math/results/flat-area-comparison/README.md) `R-VHGAOMWN` · Additional MSC: `14C17` · [Proof](math/results/flat-area-comparison/proofs/main.md) · [Proof route](math/results/flat-area-comparison/PROOF-ORDER.md)
+- [**Higher cone angles · Chen–Mullane, Problem 2.4**](math/public-questions/chen-mullane-higher-angles.md) `Q-9G9I6NJK` · Complete · Descriptive\
+  MSC 2020 · Primary: `32G15` · Secondary: `14H10`
+  - [Flat area curvature converges to Weil–Petersson powers](math/results/flat-area-comparison/README.md) `R-VHGAOMWN` · Additional MSC: `14C17` · [Proof](math/results/flat-area-comparison/proofs/main.md) · [Proof route](math/results/flat-area-comparison/PROOF-ORDER.md)
+  - [The inverse pairing and signature at arbitrary cone angles](math/results/orientation-and-resonance/README.md) `R-VE5JGQZ4` · [Proof](math/results/orientation-and-resonance/proofs/main.md) · [Proof route](math/results/orientation-and-resonance/PROOF-ORDER.md)
+  - [Stable graph classes and wall crossing in every genus](math/results/stable-graph-classes/README.md) `R-RCRJEBTC` · [Proof](math/results/stable-graph-classes/proofs/main.md) · [Proof route](math/results/stable-graph-classes/PROOF-ORDER.md)
+  - [Component limits of hyperbolic cone metrics and algebraic compactifications](math/results/component-limits/README.md) `R-5MII9MRJ` · [Proof](math/results/component-limits/proofs/main.md) · [Proof route](math/results/component-limits/PROOF-ORDER.md)
+- [**The geometry of cone-angle walls · Chen–Mullane, Problem 2.3**](math/public-questions/cone-wall-crossing.md) `Q-WV3A65T4` · Complete · Proved\
+  MSC 2020 · Primary: `32G15` · Secondary: `53D20`, `14H10`
+  - [The inverse pairing and signature at arbitrary cone angles](math/results/orientation-and-resonance/README.md) `R-VE5JGQZ4` · [Proof](math/results/orientation-and-resonance/proofs/main.md) · [Proof route](math/results/orientation-and-resonance/PROOF-ORDER.md)
+  - [Stable graph classes and wall crossing in every genus](math/results/stable-graph-classes/README.md) `R-RCRJEBTC` · [Proof](math/results/stable-graph-classes/proofs/main.md) · [Proof route](math/results/stable-graph-classes/PROOF-ORDER.md)
+  - [Symplectic cutting and complex lengths at cone-angle walls](math/results/collision-cut/README.md) `R-0SCJZX8G` · [Proof](math/results/collision-cut/proofs/main.md) · [Proof route](math/results/collision-cut/PROOF-ORDER.md)
+- [**Weil–Petersson volume of the hyperelliptic locus · Ancona–Gayet**](math/public-questions/hyperelliptic-volume.md) `Q-12NV7FEH` · Complete · Proved\
+  MSC 2020 · Primary: `32G15` · Secondary: `14H10`
+  - [A volume asymptotic for hyperelliptic curves](math/results/hyperelliptic-volume/README.md) `R-WML7DDYA` · [Proof](math/results/hyperelliptic-volume/proofs/main.md) · [Proof route](math/results/hyperelliptic-volume/PROOF-ORDER.md)
 
 #### Non-Archimedean analysis `32P`
 

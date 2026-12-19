@@ -1,0 +1,58 @@
+{
+  "id": "R-VHGAOMWN",
+  "module": "T-KZVZAFY2",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-VHGAOMWN.D2",
+          "use": "Use analytic dependence of the hyperbolic pairing and convergence of base derivatives at cusps."
+        },
+        {
+          "id": "R-VHGAOMWN.K4",
+          "use": "Use boundary tightness, strong convergence for controlled cutoffs and the fixed-level mass comparison. Apply (9.7) with zero mesh divisor for the small-angle normalization."
+        },
+        {
+          "id": "R-RCRJEBTC.J0",
+          "use": "Compare the incidence classes before and after raising the zero log orders to bound the boundary defect, and evaluate the four-point total."
+        }
+      ]
+    }
+  },
+  "also_answers": [
+    "Q-MGDWMQ69",
+    "Q-9G9I6NJK"
+  ],
+  "supporting_results": {
+    "D2": {
+      "proofs": {
+        "main": {
+          "inputs": []
+        }
+      }
+    },
+    "3F": {
+      "proofs": {
+        "main": {
+          "inputs": []
+        }
+      }
+    },
+    "K4": {
+      "proofs": {
+        "main": {
+          "inputs": [
+            {
+              "id": "R-RCRJEBTC.1Y",
+              "use": "Compare the determinant order and the hyperbolic weight with the same support function and uniformly bounded mesh potentials."
+            },
+            {
+              "id": "R-VHGAOMWN.D2",
+              "use": "Use the finite horizontal upper bound, the first moment and all local limits before testing the boundary tails."
+            }
+          ]
+        }
+      }
+    }
+  }
+}

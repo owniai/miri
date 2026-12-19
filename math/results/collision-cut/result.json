@@ -1,0 +1,18 @@
+{
+  "id": "R-0SCJZX8G",
+  "module": "Q-WV3A65T4",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-VE5JGQZ4",
+          "use": "For real sub-turn data use the convergent inverse pairing with first-slot linearity in the complex continuation."
+        },
+        {
+          "id": "R-VHGAOMWN",
+          "use": "Apply the real relative holonomy and half-square identification in (15) before varying the peripheral classes."
+        }
+      ]
+    }
+  }
+}

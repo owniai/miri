@@ -1,0 +1,57 @@
+{
+  "id": "R-RCRJEBTC",
+  "module": "T-HH6IWLFU",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-VHGAOMWN",
+          "use": "Identify the compactified limit with the normalized holonomy form. Use (T) for the full-rank realization of the top intersection at cusps."
+        },
+        {
+          "id": "R-VHGAOMWN.3F",
+          "use": "Annihilate exact tests at finite order and identify the normalized incidence classes."
+        },
+        {
+          "id": "R-RCRJEBTC.J0",
+          "use": "Evaluate the quantitative incidence limit by graph capacities and compute the first-order pushforward at one turn."
+        },
+        {
+          "id": "R-VBJOZC9Q",
+          "use": "Compute each capacity moment, bound its degree and regularity, and form the wall operator."
+        },
+        {
+          "id": "R-VE5JGQZ4",
+          "use": "Use the signature for the conversion to positive mass, and the signed density and its one-turn limit to exclude boundary loss."
+        }
+      ]
+    }
+  },
+  "also_answers": [
+    "Q-YRJTCJTU",
+    "Q-DOZ4B1S9",
+    "Q-WV3A65T4",
+    "Q-9G9I6NJK"
+  ],
+  "supporting_results": {
+    "1Y": {
+      "proofs": {
+        "main": {
+          "inputs": []
+        }
+      }
+    },
+    "J0": {
+      "proofs": {
+        "main": {
+          "inputs": [
+            {
+              "id": "R-RCRJEBTC.1Y",
+              "use": "Compare the integral flow ideal to the graph potential and use the uniform curvature bounds (4.5)\u2013(4.6)."
+            }
+          ]
+        }
+      }
+    }
+  }
+}

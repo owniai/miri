@@ -1,0 +1,23 @@
+{
+  "id": "R-VE5JGQZ4",
+  "module": "T-KZVZAFY2",
+  "also_answers": [
+    "Q-DOZ4B1S9",
+    "Q-9G9I6NJK",
+    "Q-WV3A65T4"
+  ],
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-VHGAOMWN",
+          "use": "Identify the dual metric for small angles, continue the developing centers and use integrability of the top power."
+        },
+        {
+          "id": "R-VHGAOMWN.D2",
+          "use": "Use the real-analytic dependence in (6.1) and the local barriers (6.2), including cusp limits."
+        }
+      ]
+    }
+  }
+}

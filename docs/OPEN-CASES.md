@@ -37,6 +37,14 @@
 
   - [Single-level reductivity and balanced configurations](../math/results/single-level-reductivity/proofs/main.md) `R-PRSX95MW` — Any counterexample requires a small linear system. The derived group of the connected kernel must have a simple factor failing the kernel test. On an auxiliary variety of Fano type, a prescribed power of an ample line bundle must have no nonzero section.
 
+- [**Convergence of flat area currents · Sauvaget, Conjecture 1.2**](../math/public-questions/sauvaget-current-comparison.md) `Q-MGDWMQ69` · Partial
+
+  **Question** For $t_i\ge0$ in turns, $\sum_i t_i<2g-2+n$, and $0\le d\le 3g-3+n$, does the limsup in Definition 1.1 give the current of $\frac{1}{d!}(\omega_t/(4\pi^2))^d$ against every smooth complementary test on the stable compactification?
+
+  **Answer and scope** Yes for positive angles, including integral turns, and for unmarked curves. At a cusp the original area is infinite on a dense open set of the full bundle. The continuous extension in the angles agrees with the large-order limit obtained by removing the cuts at equal logarithmic depth at each order. A uniform lower curvature bound suffices for weak convergence with varying cutoffs. With no prescribed curvature budget, the positive monotone class gives cutoff independence exactly when the $(D-d,D-d)$ component of the test is $dd^c$-closed.
+
+  - [Flat area curvature converges to Weil–Petersson powers](../math/results/flat-area-comparison/proofs/main.md) `R-VHGAOMWN` — The uncut comparison requires finite area. At cusps, controlled cuts give strong convergence. For the larger class with the stated growth and one-sided curvature bounds, the sharp conditions concern weak convergence on smooth tests. At fixed order, equal logarithmic depths give a unique limit, whereas unequal depth ratios can change the boundary current. The volume is signed in the complex orientation.
+
 - [**Strict concavity · Berman, after Corollary 1.5**](../math/public-questions/strict-entropy-concavity.md) `Q-CNQWSUGO` · Partial
 
   **Question** Does every KE Fano with discrete automorphisms fail strict entropy concavity under the stated background convention?
@@ -49,6 +57,12 @@
 
 - [**Valuations and filtrations**](../math/theory/valuations-and-filtrations.md) `T-25G0W81X`
   - [Rees derivations, simultaneous comparison and accumulation of valuation walls](../math/results/rees-derivations-and-valuation-walls/proofs/main.md) `R-SSR0OK7W` — The branch estimate allows sublinear loss. Assuming the cited statements of liuxiv 2612.0048v1, $n-2$ algebraically independent stationary initials do not suffice in general for $n\ge3$. The Notes deduce failure at every positive time on a straight segment in one normalized lc monomial chart, starting at full rational rank with nonnegative initial slopes. The Rees test requires finitely many usable denominators.
+
+- [**Stable graphs and angle walls**](../math/theory/stable-graph-volumes.md) `T-HH6IWLFU`
+  - [Stable graph classes and wall crossing in every genus](../math/results/stable-graph-classes/proofs/main.md) `R-RCRJEBTC` — The closed-simplex estimate is algebraic and requires admissible orders; unmodified ceilings can fail near zero area. The volume comparison is on the purely imaginary length axis at positive area, with complex orientation. Positive mass requires rescaling and an absolute value. At cusps we use intersections or cut weights at full rank, not infinite area. Sauvaget (7) is stated only on the smaller domain; elsewhere we implement the same Segre limit.
+
+- [**Weil–Petersson currents on cone surfaces**](../math/theory/cone-surface-currents.md) `T-KZVZAFY2`
+  - [Flat area curvature converges to Weil–Petersson powers](../math/results/flat-area-comparison/proofs/main.md) `R-VHGAOMWN` — The uncut comparison requires finite area. At cusps, controlled cuts give strong convergence. For the larger class with the stated growth and one-sided curvature bounds, the sharp conditions concern weak convergence on smooth tests. At fixed order, equal logarithmic depths give a unique limit, whereas unequal depth ratios can change the boundary current. The volume is signed in the complex orientation.
 
 - [**Determinant energies and probability limits**](../math/theory/determinant-energies-and-probability-limits.md) `T-UN2F9END`
   - [Critical windows, escape and scalar pressure tests](../math/results/critical-pressure-windows/proofs/main.md) `R-NAVOD6CC` — The countable pressure criterion for a normalized large deviation principle needs no symmetry. When every escape point minimizes the relaxed cost, one pressure suffices to test the unnormalized formula. Finiteness alone does not bound the contribution of high-entropy concentration.

@@ -1,0 +1,30 @@
+{
+  "id": "R-5MII9MRJ",
+  "module": "Q-9G9I6NJK",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-VHGAOMWN",
+          "use": "Identify the interior half-square with the relative Goldman pullback in the length–twist normalization, including at cusps and integral turns."
+        },
+        {
+          "id": "R-VHGAOMWN.D2",
+          "use": "Use (6.1), the end estimates and Lemma 6.1 for the energy and the cusp comparison, and the continuous-weight product rule."
+        },
+        {
+          "id": "R-RCRJEBTC.1Y",
+          "use": "Use the integral-flow ideal, mesh estimate and glued weights (4.3)–(4.6) before principalizing on the chosen model."
+        },
+        {
+          "id": "R-VE5JGQZ4",
+          "use": "Determine the signature on the high-angle configuration space in §14."
+        },
+        {
+          "id": "R-RCRJEBTC",
+          "use": "Compare the two-edge coefficient on the stable base with the capacity integrand in (2.1)–(2.2)."
+        }
+      ]
+    }
+  }
+}

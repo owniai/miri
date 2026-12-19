@@ -18,9 +18,45 @@
 
 - [Critical values and multiplier ideals](../math/results/critical-values-and-multiplier-ideals/proofs/main.md) `R-C6HEK49P` · 结果
 
+## [Allegretti and Bridgeland · arXiv:1802.02505v2](https://arxiv.org/abs/1802.02505v2)
+
+- [Symplectic cutting and complex lengths at cone-angle walls](../math/results/collision-cut/proofs/main.md) `R-0SCJZX8G` · 比较
+
 ## [Alper–Hall–Rydh · arXiv:1504.06467v3](https://arxiv.org/abs/1504.06467v3)
 
 - [An affine slice and finitely many flag types](../math/results/affine-slice-flag-types/proofs/main.md) `R-L2D9NJNE` · 结果
+
+## [Anagnostou and Norbury · arXiv:2212.13701v4](https://arxiv.org/abs/2212.13701v4)
+
+- [A volume asymptotic for hyperelliptic curves](../math/results/hyperelliptic-volume/proofs/main.md) `R-WML7DDYA` · 结果
+- [Component limits of hyperbolic cone metrics and algebraic compactifications](../math/results/component-limits/proofs/main.md) `R-5MII9MRJ` · 结果 + 比较
+- [Flat area curvature converges to Weil–Petersson powers](../math/results/flat-area-comparison/proofs/main.md) `R-VHGAOMWN` · 结果
+- [Stable graph classes and wall crossing in every genus](../math/results/stable-graph-classes/proofs/main.md) `R-RCRJEBTC` · 比较
+- [Symplectic cutting and complex lengths at cone-angle walls](../math/results/collision-cut/proofs/main.md) `R-0SCJZX8G` · 比较
+
+## [Anagnostou · arXiv:2310.13281v1](https://arxiv.org/abs/2310.13281v1)
+
+- [A volume asymptotic for hyperelliptic curves](../math/results/hyperelliptic-volume/proofs/main.md) `R-WML7DDYA` · 比较
+- [Stable graph classes and wall crossing in every genus](../math/results/stable-graph-classes/proofs/main.md) `R-RCRJEBTC` · 比较
+- [Symplectic cutting and complex lengths at cone-angle walls](../math/results/collision-cut/proofs/main.md) `R-0SCJZX8G` · 结果 + 比较
+
+## [Ancona and Gayet · arXiv:2605.19788v1](https://arxiv.org/abs/2605.19788v1)
+
+**原题**
+
+* [Weil–Petersson volume of the hyperelliptic locus · Ancona–Gayet](../math/public-questions/hyperelliptic-volume.md) `Q-12NV7FEH`
+
+**引用成果**
+
+- [A volume asymptotic for hyperelliptic curves](../math/results/hyperelliptic-volume/proofs/main.md) `R-WML7DDYA` · 题源
+
+## [Andersson and Lärkäng · arXiv:2506.15473v2](https://arxiv.org/abs/2506.15473v2)
+
+- [Flat area curvature converges to Weil–Petersson powers](../math/results/flat-area-comparison/proofs/main.md) `R-VHGAOMWN` · 比较
+
+## [Andersson · arXiv:1705.09274v3](https://arxiv.org/abs/1705.09274v3)
+
+- [Flat area curvature converges to Weil–Petersson powers](../math/results/flat-area-comparison/proofs/main.md) `R-VHGAOMWN` · 比较
 
 ## [Andreasson–Berman · arXiv:2406.19785v1](https://arxiv.org/abs/2406.19785v1)
 
@@ -70,6 +106,10 @@
 ## [Armentano et al. · arXiv:2502.10152v3](https://arxiv.org/abs/2502.10152v3)
 
 - [Partition zeros in the right half-plane](../math/results/right-half-plane-zeros/proofs/main.md) `R-Z9FJJT9V` · 结果
+
+## [Baer and Jerison · arXiv:1411.5303v1](https://arxiv.org/abs/1411.5303v1)
+
+- [Flat area curvature converges to Weil–Petersson powers](../math/results/flat-area-comparison/proofs/main.md) `R-VHGAOMWN` · 比较
 
 ## [Baily · arXiv:2603.08698v1](https://arxiv.org/abs/2603.08698v1)
 
@@ -237,6 +277,17 @@
 - [An adjoint Gram comparison on a fixed affine open](../math/results/adjoint-gram-comparison/proofs/main.md) `R-MFJE6KV1` · 比较
 - [Mixed Weil–Petersson powers on stable families](../math/results/mixed-weil-petersson-powers/proofs/main.md) `R-5UBPLLOG` · 结果
 
+## [Bertola and Korotkin · arXiv:1910.07140v3](https://arxiv.org/abs/1910.07140v3)
+
+- [Symplectic cutting and complex lengths at cone-angle walls](../math/results/collision-cut/proofs/main.md) `R-0SCJZX8G` · 比较
+
+## [Bierstone and Milman · arXiv:alg-geom/9508005v2](https://arxiv.org/abs/alg-geom/9508005v2)
+
+- [A uniform incidence estimate on the admissible grid](../math/results/stable-graph-classes/supporting-results/I-J0/proofs/main.md) `R-RCRJEBTC.J0` · 结果
+- [Boundary tightness and signed intersections on modifications](../math/results/flat-area-comparison/supporting-results/I-K4/proofs/main.md) `R-VHGAOMWN.K4` · 结果
+- [Component limits of hyperbolic cone metrics and algebraic compactifications](../math/results/component-limits/proofs/main.md) `R-5MII9MRJ` · 结果
+- [Integral flows and uniformly bounded mesh potentials](../math/results/stable-graph-classes/supporting-results/I-1Y/proofs/main.md) `R-RCRJEBTC.1Y` · 结果
+
 ## [Birkar · arXiv:1603.05765v4](https://arxiv.org/abs/1603.05765v4)
 
 - [Finite lattice cones and common complements](../math/results/lattice-cones-and-complements/proofs/main.md) `R-46DRT9QM` · 结果
@@ -292,6 +343,18 @@
 - [An affine slice and finitely many flag types](../math/results/affine-slice-flag-types/proofs/main.md) `R-L2D9NJNE` · 结果
 - [Large-level optimal valuations](../math/results/large-level-optimal-valuations/proofs/main.md) `R-EN2J6OPZ` · 结果
 - [Optimal valuations and finite lists](../math/results/optimal-valuations/proofs/main.md) `R-N7AEA5S7` · 结果
+
+## [Bonsante and El Emam · arXiv:2002.00810v1](https://arxiv.org/abs/2002.00810v1)
+
+- [Symplectic cutting and complex lengths at cone-angle walls](../math/results/collision-cut/proofs/main.md) `R-0SCJZX8G` · 比较
+
+## [Botero and Burgos Gil · arXiv:2004.14045v2](https://arxiv.org/abs/2004.14045v2)
+
+- [Component limits of hyperbolic cone metrics and algebraic compactifications](../math/results/component-limits/proofs/main.md) `R-5MII9MRJ` · 比较
+
+## [Botero · arXiv:2112.09007v1](https://arxiv.org/abs/2112.09007v1)
+
+- [Component limits of hyperbolic cone metrics and algebraic compactifications](../math/results/component-limits/proofs/main.md) `R-5MII9MRJ` · 比较
 
 ## [Boucksom–Eyssidieux–Guedj–Zeriahi · arXiv:0812.3674v2](https://arxiv.org/abs/0812.3674v2)
 
@@ -359,6 +422,14 @@
 
 - [Single-level reductivity and balanced configurations](../math/results/single-level-reductivity/proofs/main.md) `R-PRSX95MW` · 结果
 
+## [Budd and Zonneveld · arXiv:2307.04708v1](https://arxiv.org/abs/2307.04708v1)
+
+- [A volume asymptotic for hyperelliptic curves](../math/results/hyperelliptic-volume/proofs/main.md) `R-WML7DDYA` · 结果
+
+## [Budd · arXiv:2012.11318v2](https://arxiv.org/abs/2012.11318v2)
+
+- [A volume asymptotic for hyperelliptic curves](../math/results/hyperelliptic-volume/proofs/main.md) `R-WML7DDYA` · 结果
+
 ## [C. Xu · arXiv:1907.01114v2](https://arxiv.org/abs/1907.01114v2)
 
 - [Canonical volumes, absolute discrepancies and local realization](../math/results/analytic-discrepancy-and-realization/proofs/main.md) `R-MY18RSDC` · 结果
@@ -396,6 +467,20 @@
 - [Relative extremal functions on balls and other domains](../math/results/relative-extremal-functions/proofs/main.md) `R-LK6X0K3I` · 结果
 - [Simultaneous Dirichlet approximation and a quotient estimate](../math/results/simultaneous-dirichlet-approximation/proofs/main.md) `R-LXCDW2R3` · 结果
 
+## [Chen and Mullane · arXiv:2603.07318v1](https://arxiv.org/abs/2603.07318v1)
+
+**原题**
+
+* [Higher cone angles · Chen–Mullane, Problem 2.4](../math/public-questions/chen-mullane-higher-angles.md) `Q-9G9I6NJK`
+* [The geometry of cone-angle walls · Chen–Mullane, Problem 2.3](../math/public-questions/cone-wall-crossing.md) `Q-WV3A65T4`
+
+**引用成果**
+
+- [Component limits of hyperbolic cone metrics and algebraic compactifications](../math/results/component-limits/proofs/main.md) `R-5MII9MRJ` · 题源
+- [Flat area curvature converges to Weil–Petersson powers](../math/results/flat-area-comparison/proofs/main.md) `R-VHGAOMWN` · 题源
+- [Stable graph classes and wall crossing in every genus](../math/results/stable-graph-classes/proofs/main.md) `R-RCRJEBTC` · 题源
+- [Symplectic cutting and complex lengths at cone-angle walls](../math/results/collision-cut/proofs/main.md) `R-0SCJZX8G` · 题源
+
 ## [Chen · arXiv:1105.2430v1](https://arxiv.org/abs/1105.2430v1)
 
 - [A finite-jet Bergman formula for divisorial envelopes](../math/results/finite-jet-bergman-envelope-formula/proofs/main.md) `R-BBIVYPXK` · 结果
@@ -414,6 +499,14 @@
 - [Growth dimensions after removing the negative part](../math/results/removing-the-negative-part/proofs/main.md) `R-6GDTHMA5` · 题源
 - [Unbounded error in asymptotic vanishing](../math/results/unbounded-vanishing-error/proofs/main.md) `R-R32G2MA0` · 题源
 - [Uniform comparison of section counts and volumes](../math/results/uniform-section-volume-comparison/proofs/main.md) `R-VJAMNZPA` · 比较
+
+## [Costantini · arXiv:1910.14151v3](https://arxiv.org/abs/1910.14151v3)
+
+- [Ceiling orders and uniform convergence of incidence classes](../math/results/ceiling-orders/proofs/main.md) `R-GWD7ICJ4` · 结果
+- [Flat area curvature converges to Weil–Petersson powers](../math/results/flat-area-comparison/proofs/main.md) `R-VHGAOMWN` · 比较
+- [Stable graph classes and wall crossing in every genus](../math/results/stable-graph-classes/proofs/main.md) `R-RCRJEBTC` · 比较
+- [Testing area curvature by incidence classes](../math/results/flat-area-comparison/supporting-results/I-3F/proofs/main.md) `R-VHGAOMWN.3F` · 结果
+- [The inverse pairing and signature at arbitrary cone angles](../math/results/orientation-and-resonance/proofs/main.md) `R-VE5JGQZ4` · 方法
 
 ## [Cutkosky · arXiv:1301.5613v2](https://arxiv.org/abs/1301.5613v2)
 
@@ -478,9 +571,21 @@
 
 - [Finite angular spectrum and radial averages](../math/results/finite-angular-spectrum/proofs/main.md) `R-CJ8C08CE` · 结果
 
+## [Depperschmidt · arXiv:1101.4213v1](https://arxiv.org/abs/1101.4213v1)
+
+- [Component limits of hyperbolic cone metrics and algebraic compactifications](../math/results/component-limits/proofs/main.md) `R-5MII9MRJ` · 比较
+
 ## [Di Nezza–Trapani–Trusiani · arXiv:2310.10152v2](https://arxiv.org/abs/2310.10152v2)
 
 - [Entropy maximizers for big line bundles](../math/results/big-bundle-entropy-maximizers/proofs/main.md) `R-79HLLV0D` · 结果
+
+## [Divakaran and Gadgil · arXiv:1510.05777v1](https://arxiv.org/abs/1510.05777v1)
+
+- [Component limits of hyperbolic cone metrics and algebraic compactifications](../math/results/component-limits/proofs/main.md) `R-5MII9MRJ` · 比较
+
+## [Edidin and Graham · arXiv:math/9905081v2](https://arxiv.org/abs/math/9905081v2)
+
+- [A uniform incidence estimate on the admissible grid](../math/results/stable-graph-classes/supporting-results/I-J0/proofs/main.md) `R-RCRJEBTC.J0` · 结果
 
 ## [Ein–Lazarsfeld–Mustaţă–Nakamaye–Popa · arXiv:math/0505054v1](https://arxiv.org/abs/math/0505054v1)
 
@@ -495,13 +600,33 @@
 - [An open set without a smooth subchamber](../math/results/nonsmooth-volume-chambers/proofs/main.md) `R-5YNZ37HC` · 题源
 - [Pointwise failure of fifth-order expansion](../math/results/fifth-order-volume-failure/proofs/main.md) `R-4KBKMUVV` · 题源
 
+## [El Emam · arXiv:2307.07388v3](https://arxiv.org/abs/2307.07388v3)
+
+- [Symplectic cutting and complex lengths at cone-angle walls](../math/results/collision-cut/proofs/main.md) `R-0SCJZX8G` · 比较
+
+## [Faber and Pandharipande · arXiv:math/0002112v3](https://arxiv.org/abs/math/0002112v3)
+
+- [A volume asymptotic for hyperelliptic curves](../math/results/hyperelliptic-volume/proofs/main.md) `R-WML7DDYA` · 比较
+
 ## [Fan–Tu · arXiv:2610.02436v1](https://arxiv.org/abs/2610.02436v1)
 
 - [Concentration with maximum embedding](../math/results/two-cone-concentration/proofs/main.md) `R-FZ9T64IA` · 结果 + 方法
 
+## [Fedorchuk · arXiv:1004.4938v2](https://arxiv.org/abs/1004.4938v2)
+
+- [Symplectic cutting and complex lengths at cone-angle walls](../math/results/collision-cut/proofs/main.md) `R-0SCJZX8G` · 结果
+
+## [Feng · arXiv:1711.01018v2](https://arxiv.org/abs/1711.01018v2)
+
+- [Component limits of hyperbolic cone metrics and algebraic compactifications](../math/results/component-limits/proofs/main.md) `R-5MII9MRJ` · 结果
+
 ## [Filip–Lesieutre–Tosatti · arXiv:2312.01012v2](https://arxiv.org/abs/2312.01012v2)
 
 - [Failure of critical power bounds](../math/results/critical-power-counterexample/proofs/main.md) `R-LOT3UQ58` · 比较
+
+## [Forey · metaphor.ethz.ch/x/2022/hs/401-4037-72L/notes_o-minimality.pdf](https://metaphor.ethz.ch/x/2022/hs/401-4037-72L/notes_o-minimality.pdf)
+
+- [Flat area curvature converges to Weil–Petersson powers](../math/results/flat-area-comparison/proofs/main.md) `R-VHGAOMWN` · 结果
 
 ## [Fujita · arXiv:1709.08213v1](https://arxiv.org/abs/1709.08213v1)
 
@@ -537,6 +662,10 @@
 ## [Godfrey–Murayama · arXiv:2208.14429v5](https://arxiv.org/abs/2208.14429v5)
 
 - [Du Bois centres and analytic unions](../math/results/du-bois-centres/proofs/main.md) `R-R75KOBX6` · 结果
+
+## [Greven · arXiv:math/0609801v3](https://arxiv.org/abs/math/0609801v3)
+
+- [Component limits of hyperbolic cone metrics and algebraic compactifications](../math/results/component-limits/proofs/main.md) `R-5MII9MRJ` · 比较
 
 ## [Grulha · arXiv:2607.06717v6](https://arxiv.org/abs/2607.06717v6)
 
@@ -584,6 +713,11 @@
 - [Finite generation for local minimizers on log Fano cones](../math/results/local-minimizer-algebras/proofs/main.md) `R-AUGXOG9N` · 比较
 - [Finite lattice cones and common complements](../math/results/lattice-cones-and-complements/proofs/main.md) `R-46DRT9QM` · 比较
 
+## [Hassett · arXiv:math/0205009v1](https://arxiv.org/abs/math/0205009v1)
+
+- [Component limits of hyperbolic cone metrics and algebraic compactifications](../math/results/component-limits/proofs/main.md) `R-5MII9MRJ` · 结果
+- [Symplectic cutting and complex lengths at cone-angle walls](../math/results/collision-cut/proofs/main.md) `R-0SCJZX8G` · 结果
+
 ## [He–Li–Xu · arXiv:2410.15014v2](https://arxiv.org/abs/2410.15014v2)
 
 **原题**
@@ -598,6 +732,15 @@
 
 - [A complete intersection threefold and reduction of binary forms](../math/results/complete-intersection-binary-forms/proofs/main.md) `R-YKBE6GL2` · 结果
 
+## [Holmes · arXiv:2207.06778v3](https://arxiv.org/abs/2207.06778v3)
+
+- [A uniform incidence estimate on the admissible grid](../math/results/stable-graph-classes/supporting-results/I-J0/proofs/main.md) `R-RCRJEBTC.J0` · 结果
+
+## [Hubbard and Koch · arXiv:1301.0062v1](https://arxiv.org/abs/1301.0062v1)
+
+- [Component limits of hyperbolic cone metrics and algebraic compactifications](../math/results/component-limits/proofs/main.md) `R-5MII9MRJ` · 结果
+- [Symplectic cutting and complex lengths at cone-angle walls](../math/results/collision-cut/proofs/main.md) `R-0SCJZX8G` · 结果
+
 ## [Hultgren · doi:10.1007/s00208-024-03088-0](https://doi.org/10.1007/s00208-024-03088-0)
 
 **原题**
@@ -608,6 +751,10 @@
 
 - [A criterion for common Fekete arrays](../math/results/common-fekete-criterion/proofs/main.md) `R-V32XQH3S` · 题源 + 比较
 - [The common Fekete criterion and mean energy](../math/results/fekete-arrays-and-mean-energy/proofs/main.md) `R-JX5WM0SO` · 题源
+
+## [Jiang and Liu · arXiv:2603.11785v1](https://arxiv.org/abs/2603.11785v1)
+
+- [Stable graph classes and wall crossing in every genus](../math/results/stable-graph-classes/proofs/main.md) `R-RCRJEBTC` · 比较
 
 ## [Jihao Liu · jihaoliu.org/abs/2610.0018/](https://jihaoliu.org/abs/2610.0018/)
 
@@ -714,6 +861,10 @@
 - [Transfer to real boundary coefficients](../math/results/real-boundary-transfer/proofs/main.md) `R-I570DK26` · 结果
 - [Two formulations of Xu–Zhuang Problem 44](../math/results/xu-zhuang-problem-44/proofs/main.md) `R-D0G9UELL` · 结果
 
+## [Kapovitch · arXiv:1705.04767v3](https://arxiv.org/abs/1705.04767v3)
+
+- [Component limits of hyperbolic cone metrics and algebraic compactifications](../math/results/component-limits/proofs/main.md) `R-5MII9MRJ` · 比较
+
 ## [Kawakita · arXiv:math/0511254v2](https://arxiv.org/abs/math/0511254v2)
 
 - [A common formula for two thresholds](../math/results/common-threshold-formula/proofs/main.md) `R-81GNHYBD` · 结果
@@ -752,6 +903,15 @@
 - [Canonical volumes, absolute discrepancies and local realization](../math/results/analytic-discrepancy-and-realization/proofs/main.md) `R-MY18RSDC` · 题源 + 结果
 - [Du Bois centres and analytic unions](../math/results/du-bois-centres/proofs/main.md) `R-R75KOBX6` · 题源 + 比较
 
+## [Klimov · arXiv:2206.10578v2](https://arxiv.org/abs/2206.10578v2)
+
+- [Symplectic cutting and complex lengths at cone-angle walls](../math/results/collision-cut/proofs/main.md) `R-0SCJZX8G` · 比较
+
+## [Kresch and Vistoli · arXiv:math/0301249v1](https://arxiv.org/abs/math/0301249v1)
+
+- [Component limits of hyperbolic cone metrics and algebraic compactifications](../math/results/component-limits/proofs/main.md) `R-5MII9MRJ` · 结果
+- [Symplectic cutting and complex lengths at cone-angle walls](../math/results/collision-cut/proofs/main.md) `R-0SCJZX8G` · 结果
+
 ## [L. Wang · arXiv:2409.15718v3](https://arxiv.org/abs/2409.15718v3)
 
 - [Finite generation for weighted minimizers on projective log Fano pairs](../math/results/weighted-minimizer-algebras/proofs/main.md) `R-NWKC193F` · 比较
@@ -789,6 +949,10 @@
 ## [Li · arXiv:2204.11363v1](https://arxiv.org/abs/2204.11363v1)
 
 - [Compactness and exponential moments of normalized potentials](../math/results/normalized-potential-compactness/proofs/main.md) `R-ZOSZJM6R` · 结果
+
+## [Liu and Xu · arXiv:2610.33752v1](https://arxiv.org/abs/2610.33752v1)
+
+- [Stable graph classes and wall crossing in every genus](../math/results/stable-graph-classes/proofs/main.md) `R-RCRJEBTC` · 结果
 
 ## [Liu–Wang · arXiv:2405.10797v5](https://arxiv.org/abs/2405.10797v5)
 
@@ -844,6 +1008,22 @@
 - [Du Bois centres and analytic unions](../math/results/du-bois-centres/proofs/main.md) `R-R75KOBX6` · 结果
 - [Relative collapse of discrepancy sublevels](../math/results/discrepancy-sublevel-collapse/proofs/main.md) `R-4JWSHFMK` · 结果
 
+## [Maxim and Schürmann · arXiv:2105.13069v2](https://arxiv.org/abs/2105.13069v2)
+
+- [Component limits of hyperbolic cone metrics and algebraic compactifications](../math/results/component-limits/proofs/main.md) `R-5MII9MRJ` · 结果
+
+## [Mertens and Turiaci · arXiv:2006.07072v5](https://arxiv.org/abs/2006.07072v5)
+
+- [A volume asymptotic for hyperelliptic curves](../math/results/hyperelliptic-volume/proofs/main.md) `R-WML7DDYA` · 比较
+
+## [Mondello · arXiv:0812.1602v2](https://arxiv.org/abs/0812.1602v2)
+
+- [Component limits of hyperbolic cone metrics and algebraic compactifications](../math/results/component-limits/proofs/main.md) `R-5MII9MRJ` · 结果
+- [Concentration of horizontal curvature on smooth families](../math/results/flat-area-comparison/supporting-results/I-D2/proofs/main.md) `R-VHGAOMWN.D2` · 比较
+- [Flat area curvature converges to Weil–Petersson powers](../math/results/flat-area-comparison/proofs/main.md) `R-VHGAOMWN` · 比较
+- [Symplectic cutting and complex lengths at cone-angle walls](../math/results/collision-cut/proofs/main.md) `R-0SCJZX8G` · 方法 + 比较
+- [The inverse pairing and signature at arbitrary cone angles](../math/results/orientation-and-resonance/proofs/main.md) `R-VE5JGQZ4` · 比较
+
 ## [Murayama · arXiv:2101.10397v5](https://arxiv.org/abs/2101.10397v5)
 
 - [Canonical volumes, absolute discrepancies and local realization](../math/results/analytic-discrepancy-and-realization/proofs/main.md) `R-MY18RSDC` · 结果
@@ -857,6 +1037,10 @@
 ## [Nicaise–Xu · arXiv:1403.6792v2](https://arxiv.org/abs/1403.6792v2)
 
 - [Relative collapse of discrepancy sublevels](../math/results/discrepancy-sublevel-collapse/proofs/main.md) `R-4JWSHFMK` · 比较
+
+## [Odaka · arXiv:1406.7772v3](https://arxiv.org/abs/1406.7772v3)
+
+- [Component limits of hyperbolic cone metrics and algebraic compactifications](../math/results/component-limits/proofs/main.md) `R-5MII9MRJ` · 比较
 
 ## [Ono · arXiv:1009.0087v1](https://arxiv.org/abs/1009.0087v1)
 
@@ -878,6 +1062,10 @@
 
 - [A smoothing of the Klein quotient by quartic double planes](../math/results/klein-quotient-smoothing/proofs/main.md) `R-9DISV64S` · 结果
 - [Entropy concavity, K-polystability and the choice of background](../math/results/entropy-concavity-and-backgrounds/proofs/main.md) `R-ZXWOD1SB` · 结果
+
+## [Patakfalvi and Xu · arXiv:1503.08668v2](https://arxiv.org/abs/1503.08668v2)
+
+- [Symplectic cutting and complex lengths at cone-angle walls](../math/results/collision-cut/proofs/main.md) `R-0SCJZX8G` · 结果
 
 ## [Patakfalvi · arXiv:1208.1787v4](https://arxiv.org/abs/1208.1787v4)
 
@@ -955,6 +1143,39 @@
 
 - [Sublogarithmic boundary growth and mixed masses](../math/results/sublogarithmic-boundary-growth/proofs/main.md) `R-8RASBCT3` · 结果
 
+## [Sauvaget · arXiv:2004.03198v3](https://arxiv.org/abs/2004.03198v3)
+
+- [Stable graph classes and wall crossing in every genus](../math/results/stable-graph-classes/proofs/main.md) `R-RCRJEBTC` · 比较
+
+## [Sauvaget · arXiv:2004.03198v4](https://arxiv.org/abs/2004.03198v4)
+
+- [Stable graph classes and wall crossing in every genus](../math/results/stable-graph-classes/proofs/main.md) `R-RCRJEBTC` · 比较
+- [The inverse pairing and signature at arbitrary cone angles](../math/results/orientation-and-resonance/proofs/main.md) `R-VE5JGQZ4` · 比较
+
+## [Sauvaget · arXiv:2405.10869v1](https://arxiv.org/abs/2405.10869v1)
+
+**原题**
+
+* [Computing the volume for general cone angles · Sauvaget](../math/public-questions/general-angle-volumes.md) `Q-DOZ4B1S9`
+* [Convergence of flat area currents · Sauvaget, Conjecture 1.2](../math/public-questions/sauvaget-current-comparison.md) `Q-MGDWMQ69`
+* [Tautological class limits · Sauvaget, Claim 1.3](../math/public-questions/sauvaget-class-limit.md) `Q-YRJTCJTU`
+
+**引用成果**
+
+- [A uniform incidence estimate on the admissible grid](../math/results/stable-graph-classes/supporting-results/I-J0/proofs/main.md) `R-RCRJEBTC.J0` · 题源
+- [Ceiling orders and uniform convergence of incidence classes](../math/results/ceiling-orders/proofs/main.md) `R-GWD7ICJ4` · 题源 + 比较
+- [Component limits of hyperbolic cone metrics and algebraic compactifications](../math/results/component-limits/proofs/main.md) `R-5MII9MRJ` · 比较
+- [Flat area curvature converges to Weil–Petersson powers](../math/results/flat-area-comparison/proofs/main.md) `R-VHGAOMWN` · 题源
+- [Stable graph classes and wall crossing in every genus](../math/results/stable-graph-classes/proofs/main.md) `R-RCRJEBTC` · 题源 + 比较
+- [The inverse pairing and signature at arbitrary cone angles](../math/results/orientation-and-resonance/proofs/main.md) `R-VE5JGQZ4` · 比较
+
+## [Schumacher and Trapani · arXiv:0809.0058v3](https://arxiv.org/abs/0809.0058v3)
+
+- [A volume asymptotic for hyperelliptic curves](../math/results/hyperelliptic-volume/proofs/main.md) `R-WML7DDYA` · 结果
+- [Concentration of horizontal curvature on smooth families](../math/results/flat-area-comparison/supporting-results/I-D2/proofs/main.md) `R-VHGAOMWN.D2` · 方法
+- [Flat area curvature converges to Weil–Petersson powers](../math/results/flat-area-comparison/proofs/main.md) `R-VHGAOMWN` · 比较
+- [Symplectic cutting and complex lengths at cone-angle walls](../math/results/collision-cut/proofs/main.md) `R-0SCJZX8G` · 方法
+
 ## [Seo · arXiv:2610.08741v2](https://arxiv.org/abs/2610.08741v2)
 
 - [Canonical volumes, absolute discrepancies and local realization](../math/results/analytic-discrepancy-and-realization/proofs/main.md) `R-MY18RSDC` · 结果
@@ -975,6 +1196,14 @@
 
 - [Quasi-monomial valuations as Zhou valuations](../math/results/quasi-monomial-zhou-valuations/proofs/main.md) `R-WEE39D0U` · 结果
 
+## [Takhtajan and Zograf · arXiv:math/0112170v1](https://arxiv.org/abs/math/0112170v1)
+
+- [Symplectic cutting and complex lengths at cone-angle walls](../math/results/collision-cut/proofs/main.md) `R-0SCJZX8G` · 比较
+
+## [Takhtajan · arXiv:1708.09052v3](https://arxiv.org/abs/1708.09052v3)
+
+- [Symplectic cutting and complex lengths at cone-angle walls](../math/results/collision-cut/proofs/main.md) `R-0SCJZX8G` · 比较
+
 ## [Temkin · arXiv:0912.2570v3](https://arxiv.org/abs/0912.2570v3)
 
 - [A finite differential-equation formula for projective partition functions](../math/results/projective-partition-equation/proofs/main.md) `R-K0C7P7RH` · 结果
@@ -982,6 +1211,22 @@
 ## [The Stacks Project · stacks.math.columbia.edu/tag/07QZ](https://stacks.math.columbia.edu/tag/07QZ)
 
 - [Canonical volumes, absolute discrepancies and local realization](../math/results/analytic-discrepancy-and-realization/proofs/main.md) `R-MY18RSDC` · 结果
+
+## [The Stacks Project · stacks.math.columbia.edu/tag/0BR0](https://stacks.math.columbia.edu/tag/0BR0)
+
+- [A uniform incidence estimate on the admissible grid](../math/results/stable-graph-classes/supporting-results/I-J0/proofs/main.md) `R-RCRJEBTC.J0` · 结果
+
+## [The Stacks Project · stacks.math.columbia.edu/tag/0BS3](https://stacks.math.columbia.edu/tag/0BS3)
+
+- [A uniform incidence estimate on the admissible grid](../math/results/stable-graph-classes/supporting-results/I-J0/proofs/main.md) `R-RCRJEBTC.J0` · 结果
+
+## [Tu and Chen · arXiv:1804.00790v1](https://arxiv.org/abs/1804.00790v1)
+
+- [Flat area curvature converges to Weil–Petersson powers](../math/results/flat-area-comparison/proofs/main.md) `R-VHGAOMWN` · 比较
+
+## [van den Dries · doi:10.2307/2118545](https://doi.org/10.2307/2118545)
+
+- [Flat area curvature converges to Weil–Petersson powers](../math/results/flat-area-comparison/proofs/main.md) `R-VHGAOMWN` · 结果
 
 ## [Xu · arXiv:2010.15093v1](https://arxiv.org/abs/2010.15093v1)
 

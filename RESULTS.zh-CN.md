@@ -4,11 +4,11 @@
 
 | 类别 | 专题数 | 成果数 |
 |---|---:|---:|
-| [理论](#理论) | 6 | 89 |
-| [公开问题](#公开问题) | 68 | 80 |
+| [理论](#理论) | 8 | 93 |
+| [公开问题](#公开问题) | 74 | 87 |
 | [构造与反例](#构造与反例) | 2 | 8 |
 | [应用](#应用) | 3 | 5 |
-| **合计** | **79** | **181** |
+| **合计** | **87** | **189** |
 
 ## 理论
 
@@ -72,7 +72,25 @@ MSC 2020 · 主分类: `14C20`
 
 - [Uniform comparison of section counts and volumes](math/results/uniform-section-volume-comparison/README.md) `R-VJAMNZPA` · [证明](math/results/uniform-section-volume-comparison/proofs/main.md) · [证明路线](math/results/uniform-section-volume-comparison/PROOF-ORDER.md)
 
+#### 代数曲线 `14H`
+
+##### [Stable graphs and angle walls](math/theory/stable-graph-volumes.md) `T-HH6IWLFU`
+
+MSC 2020 · 主分类: `14H10` · 次分类: `14C17`, `32G15`
+
+- [A rational wall rule for graph capacities](math/results/capacity-splines/README.md) `R-VBJOZC9Q` · 补充分类: `52B20` · [证明](math/results/capacity-splines/proofs/main.md) · [证明路线](math/results/capacity-splines/PROOF-ORDER.md)
+- [Stable graph classes and wall crossing in every genus](math/results/stable-graph-classes/README.md) `R-RCRJEBTC` · [证明](math/results/stable-graph-classes/proofs/main.md) · [证明路线](math/results/stable-graph-classes/PROOF-ORDER.md)
+
 ### 多复变函数与解析空间 `32`
+
+#### 解析结构的形变 `32G`
+
+##### [Weil–Petersson currents on cone surfaces](math/theory/cone-surface-currents.md) `T-KZVZAFY2`
+
+MSC 2020 · 主分类: `32G15` · 次分类: `14H10`, `32U40`
+
+- [Flat area curvature converges to Weil–Petersson powers](math/results/flat-area-comparison/README.md) `R-VHGAOMWN` · 补充分类: `14C17` · [证明](math/results/flat-area-comparison/proofs/main.md) · [证明路线](math/results/flat-area-comparison/PROOF-ORDER.md)
+- [The inverse pairing and signature at arbitrary cone angles](math/results/orientation-and-resonance/README.md) `R-VE5JGQZ4` · [证明](math/results/orientation-and-resonance/proofs/main.md) · [证明路线](math/results/orientation-and-resonance/PROOF-ORDER.md)
 
 #### 多势理论 `32U`
 
@@ -231,6 +249,13 @@ MSC 2020 · 主分类: `60F10` · 次分类: `82B21`, `32U15`
   MSC 2020 · 主分类: `14G40` · 次分类: `11G50`
   - [Arithmetic partition functions and height](math/results/arithmetic-partition-height/README.md) `R-PMWR6QPL` · [证明](math/results/arithmetic-partition-height/proofs/main.md) · [证明路线](math/results/arithmetic-partition-height/PROOF-ORDER.md)
 
+#### 代数曲线 `14H`
+
+- [**Tautological class limits · Sauvaget, Claim 1.3**](math/public-questions/sauvaget-class-limit.md) `Q-YRJTCJTU` · 完整解答 · 已否证\
+  MSC 2020 · 主分类: `14H10` · 次分类: `14C17`, `32G15`
+  - [Ceiling orders and uniform convergence of incidence classes](math/results/ceiling-orders/README.md) `R-GWD7ICJ4` · [证明](math/results/ceiling-orders/proofs/main.md) · [证明路线](math/results/ceiling-orders/PROOF-ORDER.md)
+  - [Stable graph classes and wall crossing in every genus](math/results/stable-graph-classes/README.md) `R-RCRJEBTC` · [证明](math/results/stable-graph-classes/proofs/main.md) · [证明路线](math/results/stable-graph-classes/PROOF-ORDER.md)
+
 #### 曲面与高维代数簇 `14J`
 
 - [**Asymptotic expansions of quantized stability thresholds · Jin–Rubinstein, Problem 1.2**](math/public-questions/periods-of-quantized-thresholds.md) `Q-ZIBSGFCM` · 加强 · 已否证\
@@ -266,6 +291,30 @@ MSC 2020 · 主分类: `60F10` · 次分类: `82B21`, `32U15`
   - [Real zeros on projective three-space](math/results/real-zeros-on-projective-three-space/README.md) `R-WMUT3DMG` · [证明](math/results/real-zeros-on-projective-three-space/proofs/main.md) · [证明路线](math/results/real-zeros-on-projective-three-space/PROOF-ORDER.md)
 
 ### 多复变函数与解析空间 `32`
+
+#### 解析结构的形变 `32G`
+
+- [**Computing the volume for general cone angles · Sauvaget**](math/public-questions/general-angle-volumes.md) `Q-DOZ4B1S9` · 完整解答 · 描述性解答\
+  MSC 2020 · 主分类: `32G15` · 次分类: `14H10`, `14C17`
+  - [The inverse pairing and signature at arbitrary cone angles](math/results/orientation-and-resonance/README.md) `R-VE5JGQZ4` · [证明](math/results/orientation-and-resonance/proofs/main.md) · [证明路线](math/results/orientation-and-resonance/PROOF-ORDER.md)
+  - [Stable graph classes and wall crossing in every genus](math/results/stable-graph-classes/README.md) `R-RCRJEBTC` · [证明](math/results/stable-graph-classes/proofs/main.md) · [证明路线](math/results/stable-graph-classes/PROOF-ORDER.md)
+- [**Convergence of flat area currents · Sauvaget, Conjecture 1.2**](math/public-questions/sauvaget-current-comparison.md) `Q-MGDWMQ69` · 部分解答 · 肯定\
+  MSC 2020 · 主分类: `32G15` · 次分类: `32U40`, `14H10`
+  - [Flat area curvature converges to Weil–Petersson powers](math/results/flat-area-comparison/README.md) `R-VHGAOMWN` · 补充分类: `14C17` · [证明](math/results/flat-area-comparison/proofs/main.md) · [证明路线](math/results/flat-area-comparison/PROOF-ORDER.md)
+- [**Higher cone angles · Chen–Mullane, Problem 2.4**](math/public-questions/chen-mullane-higher-angles.md) `Q-9G9I6NJK` · 完整解答 · 描述性解答\
+  MSC 2020 · 主分类: `32G15` · 次分类: `14H10`
+  - [Flat area curvature converges to Weil–Petersson powers](math/results/flat-area-comparison/README.md) `R-VHGAOMWN` · 补充分类: `14C17` · [证明](math/results/flat-area-comparison/proofs/main.md) · [证明路线](math/results/flat-area-comparison/PROOF-ORDER.md)
+  - [The inverse pairing and signature at arbitrary cone angles](math/results/orientation-and-resonance/README.md) `R-VE5JGQZ4` · [证明](math/results/orientation-and-resonance/proofs/main.md) · [证明路线](math/results/orientation-and-resonance/PROOF-ORDER.md)
+  - [Stable graph classes and wall crossing in every genus](math/results/stable-graph-classes/README.md) `R-RCRJEBTC` · [证明](math/results/stable-graph-classes/proofs/main.md) · [证明路线](math/results/stable-graph-classes/PROOF-ORDER.md)
+  - [Component limits of hyperbolic cone metrics and algebraic compactifications](math/results/component-limits/README.md) `R-5MII9MRJ` · [证明](math/results/component-limits/proofs/main.md) · [证明路线](math/results/component-limits/PROOF-ORDER.md)
+- [**The geometry of cone-angle walls · Chen–Mullane, Problem 2.3**](math/public-questions/cone-wall-crossing.md) `Q-WV3A65T4` · 完整解答 · 已证明\
+  MSC 2020 · 主分类: `32G15` · 次分类: `53D20`, `14H10`
+  - [The inverse pairing and signature at arbitrary cone angles](math/results/orientation-and-resonance/README.md) `R-VE5JGQZ4` · [证明](math/results/orientation-and-resonance/proofs/main.md) · [证明路线](math/results/orientation-and-resonance/PROOF-ORDER.md)
+  - [Stable graph classes and wall crossing in every genus](math/results/stable-graph-classes/README.md) `R-RCRJEBTC` · [证明](math/results/stable-graph-classes/proofs/main.md) · [证明路线](math/results/stable-graph-classes/PROOF-ORDER.md)
+  - [Symplectic cutting and complex lengths at cone-angle walls](math/results/collision-cut/README.md) `R-0SCJZX8G` · [证明](math/results/collision-cut/proofs/main.md) · [证明路线](math/results/collision-cut/PROOF-ORDER.md)
+- [**Weil–Petersson volume of the hyperelliptic locus · Ancona–Gayet**](math/public-questions/hyperelliptic-volume.md) `Q-12NV7FEH` · 完整解答 · 已证明\
+  MSC 2020 · 主分类: `32G15` · 次分类: `14H10`
+  - [A volume asymptotic for hyperelliptic curves](math/results/hyperelliptic-volume/README.md) `R-WML7DDYA` · [证明](math/results/hyperelliptic-volume/proofs/main.md) · [证明路线](math/results/hyperelliptic-volume/PROOF-ORDER.md)
 
 #### 非阿基米德分析 `32P`
 
