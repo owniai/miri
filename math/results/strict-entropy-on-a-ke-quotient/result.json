@@ -1,0 +1,18 @@
+{
+  "id": "R-U9FUZHT0",
+  "module": "Q-CNQWSUGO",
+  "proofs": {
+    "main": {
+      "inputs": [
+        {
+          "id": "R-W1JI7YHV",
+          "use": "Apply the conditional dual energy inequality and equality for independent laws to combine the restricted pressures and characterize joint optimizers."
+        },
+        {
+          "id": "R-T0TP8NUB",
+          "use": "Adapt the cylindrical reflection argument to a strip of width π/2 and combined area below 8π to prove rotational invariance of every subcritical sphere optimizer."
+        }
+      ]
+    }
+  }
+}

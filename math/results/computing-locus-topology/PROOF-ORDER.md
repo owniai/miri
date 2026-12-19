@@ -10,7 +10,7 @@ Read the numbered steps in order. Each premise comes before the step that uses i
 
 [Proof](proofs/main.md)
 
-**Used directly by** [R-AYS9WCR4](../tangential-domination/proofs/main.md), [R-P3TZHY58](../maximal-tropical-valuations/proofs/main.md)
+**Used directly by** [R-AYS9WCR4](../tangential-domination/proofs/main.md), [R-P3TZHY58](../maximal-tropical-valuations/proofs/main.md), [R-VSNQAT15](../special-valuation-loci/proofs/main.md)
 
 1. [Finite lattice cones and common complements](../lattice-cones-and-complements/proofs/main.md) `R-46DRT9QM`
 2. [Relative collapse of discrepancy sublevels](../discrepancy-sublevel-collapse/proofs/main.md) `R-4JWSHFMK`
